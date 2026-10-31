@@ -19,7 +19,10 @@
   buildings, 241 units; through 2026-10-22), built since 2018 4,368 -> 4,609; 2018-25 unchanged (= Housing Audit).
   Pipeline animation extended the same way (`b537534a`): co_end = latest non-finaled completion (2026-10-22);
   headline 485 to Jun 2026 -> **513 finished in the 12 months to Oct 2026**; headless check: no JS errors, the
-  "Can it pencil?" tab opens. All committed on dev; deploy (push main) + flyctl are John's.
+  "Can it pencil?" tab opens.
+- **DEPLOYED (John pushed main `709a8edb`, 2026-10-31):** the tab + game, v4 b93c51c1 data through today, tour
+  geometry, and the pending dev pages (methodology rewrite, audit links, curriculum counts, apr-classroom.html --
+  John: "publish everything"). Datasette: `cd datasette-deploy && flyctl deploy` still John's.
 - **John:** deploy (push main, playbook E) and `cd datasette-deploy && flyctl deploy`. `scripts/tours/sync_status_from_v4.py`
   carries another session's uncommitted 10-21 edit (Status-line check), used in this run, left uncommitted.
   Tour packages / video renders not rebuilt (the tours step).

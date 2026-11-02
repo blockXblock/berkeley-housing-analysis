@@ -14,6 +14,12 @@
   fixed:** gen_bond_incidence read only the newest Measure U baseline (2026-10-03_v4), which lacks
   rate_today_avg_100k, so any regeneration since 10-03 would have shown "today avg" $67 (the peak) for $50; baselines
   now layer oldest-first (the served page was generated before 10-03 and is right).
+- **Live mailing addresses (`12670506`; John wrote it):** owner_signals' absentee/portfolio signals read the County's
+  live Parcels feed (edited 2026-11-01) where present (28,896 of 29,163; 1,517 differ from the 2025-26 roll);
+  `mailing_source` per parcel; assessor_roll untouched. parcel_facts.db snapshot
+  `keep_snapshot_2026-11-02_pre-owner-signals.db`; absentee 6,317 -> 6,393. No page displays these fields yet.
+  Ownership map regenerated `7f1cc694` (39 parcels re-typed by the 10-03 owner_name canon); deploy staged on main
+  `68f512c7` (worktree scratch/2026-11-02/deploy-main2), John pushes. No state dataset of private owner names exists.
 - **Draft:** `notes/2026-11-02_cpra_alameda_assessor_secured_roll.md` — current secured roll with owner names, via the
   County's NextRequest portal to the Assessor (or its paid roll-data product). John submits.
 

@@ -118,3 +118,10 @@ finaled, expired, cancelled)" item was not honoured (still `Issued`-only) → th
 Neither file has been ingested into v2/v4 (as of 2026-09-21). The 2025-2026 file closes the 2026 gap to July 7;
 the Accela date-range census (`data/raw/accela/date_range/`) covers filings July 8 → today.
 `2026 Master Permits Log.xlsx` in this dir = the #26-1972 Planning production (also in `scratch/2026-08-09/`).
+
+## Requests outstanding
+
+| request | filed | asks for | status |
+|---|---|---|---|
+| NextRequest #26-3442 | 2026-11-02 | BP Annual Permit Report, 2026-01-01 to fulfillment, + status, finaled date, CO date, applicant/contractor, fees (`notes/2026-10-30_cpra_bp_refresh_jul_to_date.md`) | open |
+

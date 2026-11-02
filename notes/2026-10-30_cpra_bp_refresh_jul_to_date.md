@@ -2,7 +2,7 @@
 title: "CPRA draft — building-permit report refresh, July 2026 to date"
 date: 2026-10-30
 type: note
-status: SUBMITTED 2026-11-02 as City of Berkeley NextRequest #26-3442 (main request; the optional second request not yet filed)
+status: SUBMITTED 2026-11-02 as City of Berkeley NextRequest #26-3442 + the recurring-data request as #26-3443
 area: notes
 ---
 
@@ -73,6 +73,6 @@ mayor-deck open-data ask).
 
 ## After submitting
 - **Filed 2026-11-02: #26-3442** (cityofberkeleyca.nextrequest.com), with "Excel, or CSV if easier". The recurring-data
-  request is still to file.
+  request: **#26-3443**, same day.
 - Log the request number and date here and in `data/raw/cpra-downloads/README.md`.
 - Watch Gmail for `from:nextrequest.com` "[Document Released]" (memory: fulfilments have sat unfetched for weeks).

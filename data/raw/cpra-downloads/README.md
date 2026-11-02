@@ -124,4 +124,4 @@ the Accela date-range census (`data/raw/accela/date_range/`) covers filings July
 | request | filed | asks for | status |
 |---|---|---|---|
 | NextRequest #26-3442 | 2026-11-02 | BP Annual Permit Report, 2026-01-01 to fulfillment, + status, finaled date, CO date, applicant/contractor, fees (`notes/2026-10-30_cpra_bp_refresh_jul_to_date.md`) | open |
-
+| NextRequest #26-3443 | 2026-11-02 | any recurring BP issuance/completion export or policy (incl. the APR's source data), and its latest instance | open |

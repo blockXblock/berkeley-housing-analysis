@@ -19,7 +19,11 @@
   `mailing_source` per parcel; assessor_roll untouched. parcel_facts.db snapshot
   `keep_snapshot_2026-11-02_pre-owner-signals.db`; absentee 6,317 -> 6,393. No page displays these fields yet.
   Ownership map regenerated `7f1cc694` (39 parcels re-typed by the 10-03 owner_name canon); deploy staged on main
-  `68f512c7` (worktree scratch/2026-11-02/deploy-main2), John pushes. No state dataset of private owner names exists.
+  `68f512c7` (worktree scratch/2026-11-02/deploy-main2), John pushes.
+- **Bond map "Where the bill goes" view (`c8f7b16d`; staged on main `ce5f1116` with the ownership map):** owner-occupied
+  15,959 / Berkeley-billed not owner-occupied 6,376 / elsewhere in CA 4,482 / out of state 813 / none 31. 31.7% of the
+  bond on parcels billed outside Berkeley; 25.6% on non-owner-occupied Berkeley-billed. 1146 Keeler (sold 2025-03)
+  now bills to itself; the roll's Los Gatos was the prior owner (the roll oracle in refresh_parcel_owners still holds). No state dataset of private owner names exists.
 - **Draft:** `notes/2026-11-02_cpra_alameda_assessor_secured_roll.md` — current secured roll with owner names, via the
   County's NextRequest portal to the Assessor (or its paid roll-data product). John submits.
 

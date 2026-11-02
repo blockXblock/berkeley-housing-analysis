@@ -2,7 +2,7 @@
 title: "CPRA draft — Alameda County Assessor: current secured roll with owner names (Berkeley)"
 date: 2026-11-02
 type: note
-status: draft (not submitted; John submits)
+status: SUBMITTED 2026-11-02 as Alameda County NextRequest #26-1199 (Assessor)
 area: notes
 ---
 
@@ -52,6 +52,7 @@ at the Assessor's public records section in Oakland. Fee amount not confirmed; c
 ---
 
 ## After submitting
+- **Filed 2026-11-02: #26-1199** (alamedacountyca.nextrequest.com, department Assessor).
 - Log the request number and date here and in `data/raw/cpra-downloads/README.md` (or a new
   `data/raw/alameda_assessor/README.md` for County productions).
 - Watch Gmail for the County's NextRequest mail (memory: fulfillments have sat unfetched for weeks).

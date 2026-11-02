@@ -24,6 +24,8 @@
   15,959 / Berkeley-billed not owner-occupied 6,376 / elsewhere in CA 4,482 / out of state 813 / none 31. 31.7% of the
   bond on parcels billed outside Berkeley; 25.6% on non-owner-occupied Berkeley-billed. 1146 Keeler (sold 2025-03)
   now bills to itself; the roll's Los Gatos was the prior owner (the roll oracle in refresh_parcel_owners still holds). No state dataset of private owner names exists.
+- **Datasette DEPLOYED 2026-11-02** (flyctl, berkeley-housing.fly.dev): the 10-31 regenerated DBs (people 13,072,
+  verified live = local) + the 10-27 robots.txt (datasette-block-robots), which had been committed but not deployed.
 - **CPRA filed 2026-11-02: City #26-3442** (BP report 2026-01-01 to date). + **#26-3443** (recurring permit-data export/policy);
   **County #26-1199** (Assessor secured roll with owner names). All three open; cloud routine trig_01G7tKJkK1GwhMi7FqGdB2ti
   checks Gmail Mon+Thu 8am PT and emails John only when something arrives (portal cityofberkeleyca.nextrequest.com; County alamedacountyca.nextrequest.com).

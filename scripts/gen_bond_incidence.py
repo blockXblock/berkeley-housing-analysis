@@ -90,6 +90,19 @@ def main():
     lic = pd.read_sql("SELECT capn, named_owner AS lic_owner FROM owner_signals WHERE named_owner_source LIKE "
                       "'business_licence%'", sqlite3.connect("databases/parcel_facts.db"))
     p = p.merge(lic.drop_duplicates("capn"), on="capn", how="left")
+    # WHERE THE TAX BILL GOES (John, 2026-11-02: "add the absentee owners view"): owner_signals' mailing address, from the
+    # County's LIVE Parcels feed (refresh_parcel_owners.py, mailing_source). A PROXY: an out-of-town owner mailing to a
+    # local manager reads as local; a Berkeley owner with a PO box elsewhere reads as absentee. Owner-occupied (HOEX)
+    # comes first. ab: 0 unknown, 1 owner-occupied, 2 mails within Berkeley, 3 elsewhere in California, 4 out of state.
+    ms = pd.read_sql("SELECT capn, mailing_city_state AS mail_cs FROM owner_signals",
+                     sqlite3.connect("databases/parcel_facts.db"))
+    p = p.merge(ms.drop_duplicates("capn"), on="capn", how="left")
+    _mc = p.mail_cs.fillna("").str.upper().str.strip()
+    p["ab"] = 0
+    p.loc[_mc.ne("") & ~_mc.str.endswith(" CA"), "ab"] = 4
+    p.loc[_mc.str.endswith(" CA"), "ab"] = 3
+    p.loc[_mc.str.startswith("BERKELEY"), "ab"] = 2
+    p.loc[p.owner_occupied == 1, "ab"] = 1
 
     # ---- (a) Prop 13 position: IMPORT the scorer, never re-derive (scripts/tax_incidence/score_prop13.py) ----
     from scripts.tax_incidence import score_prop13 as sp
@@ -174,6 +187,9 @@ def main():
         "p13_spread_med": round(blk.av_sqft_max_over_min.median(), 1),
         "p13_benefit_m": round(blkref.p13_ben.sum() / 1e6, 0),
         # (b) true sales 2023-2025
+        "ab_out_n": int((p.ab >= 3).sum()), "ab_oos_n": int((p.ab == 4).sum()),
+        "ab_out_share": round(100 * p.loc[p.ab >= 3, "cost_av"].sum() / p.cost_av.sum(), 1),
+        "ab_local_share": round(100 * p.loc[p.ab == 2, "cost_av"].sum() / p.cost_av.sum(), 1),
         "sold_n": int(len(sold)), "sold_pct": round(100 * len(sold) / n, 1),
         "xfer_n": int(((p.xfer_yr > 0) & (p.sold_yr == 0)).sum()),
         "sold_med": round(sold.cost_av.median(), 0), "unsold_med": round(p[p.sold_yr == 0].cost_av.median(), 0),
@@ -228,6 +244,7 @@ def main():
     feats = [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(x, 5), round(y, 5)]},
               "properties": {"v": int(av / 1000), "c": int(c), "d": int(d), "t": int(t) if pd.notna(t) else -1,
                              "a": a, "own": _s(_display_owner(ow)), "lo": _s(_display_owner(lo)) if pd.notna(lo) else "",
+                             "ab": int(ab), "mc": _s(mc).title() if ab >= 2 else "",
                              "ot": _s(otp), "ub": _s(ub),
                              "yb": int(yb) if pd.notna(yb) else 0, "oo": int(oo),
                              "sq": int(sqf) if pd.notna(sqf) else 0, "ds": int(dsq) if pd.notna(dsq) else 0,
@@ -236,9 +253,9 @@ def main():
                              "sy": int(sy), "sv": int(sv) if (pd.notna(sv) and sv > 0) else 0,
                              "xy": int(xy) if not sy else 0,
                              "bl": int(bl), "cl": int(cl), "cg": int(cg)}}
-             for x, y, av, c, d, t, a, ow, lo, otp, ub, yb, oo, sqf, dsq, pdisc, pref, pben, sy, sv, xy, bl, cl, cg in zip(
+             for x, y, av, c, d, t, a, ow, lo, ab, mc, otp, ub, yb, oo, sqf, dsq, pdisc, pref, pben, sy, sv, xy, bl, cl, cg in zip(
                  p.Longitude, p.Latitude, p.TotalNetValue, p.cost_av, p.delta, p.tenure, p.addr,
-                 p.owner_name, p.lic_owner, p.owner_type, p.use_bucket, p.build_year, p.owner_occupied,
+                 p.owner_name, p.lic_owner, p.ab, p.mail_cs, p.owner_type, p.use_bucket, p.build_year, p.owner_occupied,
                  p.sqft, p.delta_sq, p.p13_disc, p.p13_ref, p.p13_ben, p.sold_yr, p.sold_val, p.xfer_yr,
                  p.bill, p.city_levies, p.city_go)]
     blk_feats = [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(r.lon, 5), round(r.lat, 5)]},
@@ -276,6 +293,7 @@ def main():
 <button id="b_c" class="on" onclick="mode('c')">Annual $ cost</button>
 <button id="b_b" onclick="mode('b')">% of your tax bill</button>
 <button id="b_o" onclick="mode('o')">Owner-occupied vs rental</button>
+<button id="b_a" onclick="mode('a')">Where the bill goes</button>
 <button id="b_d" onclick="mode('d')">Flat / sqft vs ad-valorem</button>
 <button id="b_p" onclick="mode('p')">Prop 13 vs neighbors</button>
 <button id="b_s" onclick="mode('s')">Sold 2023–25</button>
@@ -338,6 +356,9 @@ const CAPb=()=>DEN=='bill'
 const CAPd='Same $300M raised as a FLAT parcel tax ('+usd(S.flat)+'/parcel). Red = you would pay MORE under a flat tax (long-held, low assessed value); blue = LESS (recent, high value). A flat tax shifts burden onto long-held owners.';
 const CAPt='Years since the LAST RECORDED DOCUMENT (sale, refinance, transfer) — NOT years owned. The red 2020-22 bulge is the pandemic refinance wave (2811 Benvenue, owned since 1988, shows as 2021 from a refi/trust recording). A financial-activity signal, not tenure.';
 const OO=['match',['get','oo'],1,'#1a9850','#e34a33'];
+const ABX=['match',['get','ab'],1,'#1a9850',2,'#fee08b',3,'#fc8d59',4,'#b2182b','#cfd8dc'];
+const LA='<div><span class="sw" style="background:#1a9850"></span>owner-occupied (homeowner\\'s exemption)</div><div><span class="sw" style="background:#fee08b"></span>bill mails to a Berkeley address, not owner-occupied</div><div><span class="sw" style="background:#fc8d59"></span>bill mails elsewhere in California</div><div><span class="sw" style="background:#b2182b"></span>bill mails out of state</div><div><span class="sw" style="background:#cfd8dc"></span>no mailing address on record</div>';
+const CAPa='Where each parcel\\'s tax bill is MAILED, from the County\\'s live parcel feed (November 2026). A proxy for absentee ownership, not proof: an out-of-town owner who uses a local property manager reads as local, and a Berkeley owner with a PO box elsewhere reads as absentee. Owner-occupied comes from the $7,000 homeowner\\'s exemption, a floor.';
 const LO='<div><span class="sw" style="background:#1a9850"></span>owner-occupied (has $7k homeowner\\'s exemption)</div><div><span class="sw" style="background:#e34a33"></span>rental / non-owner-occupied / commercial</div>';
 const CAPo='Owner-occupied (green) vs everything else (red), flagged by the $7,000 homeowner\\'s exemption — a FLOOR (some owner-occupiers never file). Tax on rentals & commercial is largely passed through to tenants, so renters bear it indirectly.';
 function rateLbl(){return RATE==S.rate_avg?'city avg $'+S.rate_avg:RATE==S.rate_peak?'city peak $'+S.rate_peak:RATE==S.rate_today_avg?"today\\'s base, avg $"+Math.round(S.rate_today_avg):"today\\'s base, peak $"+Math.round(S.rate_today);}
@@ -349,6 +370,7 @@ function rateNote(){
 }
 function stat(m){
  const f=RATE/S.rate_today;
+ if(m=='a') return '<span class="big">'+S.ab_out_share+'%</span> of the bond falls on parcels whose bill mails outside Berkeley ('+S.ab_out_n.toLocaleString()+' parcels, '+S.ab_oos_n.toLocaleString()+' of them out of state)<br>another '+S.ab_local_share+'% on non-owner-occupied parcels billed to a Berkeley address';
  if(m=='c') return '<span class="big">'+usd(S.med_av*f)+'/yr</span> median parcel · '+rateLbl()+'<br>range '+usd(S.p10*f)+' – '+usd(S.p90*f)+' ('+Math.round(S.ineq)+'× spread for the same bond)';
  if(m=='b'){const g=Math.round(100*RATE/S.city_go_rate); return DEN=='bill'
    ?'<span class="big">'+(S.bill_pct_med*f).toFixed(1)+'%</span> of the median single-family tax bill · '+rateLbl()+'<br>('+S.bill_n.toLocaleString()+' single-family parcels; whole bill excl. garbage & lighting fees)'
@@ -361,16 +383,16 @@ function stat(m){
  return '<span class="big">'+Math.round(S.recent5)+'%</span> of parcels recorded a document in the last 5 years (the refi wave) — a financial-activity signal, <b>not</b> years owned';
 }
 function mode(m){ MODE=m;
- for(const k of ['c','b','o','d','p','s','t']) document.getElementById('b_'+k).className = k==m?'on':'';
+ for(const k of ['c','b','o','a','d','p','s','t']) document.getElementById('b_'+k).className = k==m?'on':'';
  document.getElementById('rates').style.display = (m=='c'||m=='b')?'block':'none';
  document.getElementById('dens').style.display = m=='b'?'block':'none';
  document.getElementById('alts').style.display = m=='d'?'block':'none';
- map.setPaintProperty('pts','circle-color', m=='c'?costExpr(RATE):m=='b'?pctExpr(RATE,DEN=='bill'?'bl':'cl'):m=='o'?OO:m=='d'?(ALT=='sq'?DSQ:DELTA):m=='p'?P13:m=='s'?SOLD:TEN);
+ map.setPaintProperty('pts','circle-color', m=='c'?costExpr(RATE):m=='b'?pctExpr(RATE,DEN=='bill'?'bl':'cl'):m=='o'?OO:m=='a'?ABX:m=='d'?(ALT=='sq'?DSQ:DELTA):m=='p'?P13:m=='s'?SOLD:TEN);
  map.setLayoutProperty('blk','visibility', m=='p'?'visible':'none');
  map.setPaintProperty('pts','circle-opacity', m=='s'?['case',['>',['get','sy'],0],1,['>',['get','xy'],0],0.7,0.25]:0.9);
  map.setPaintProperty('pts','circle-stroke-opacity', m=='s'?['case',['>',['get','sy'],0],1,0.15]:1);
- document.getElementById('legend').innerHTML = m=='c'?LC:m=='b'?(DEN=='bill'?LB:LBc):m=='o'?LO:m=='d'?(ALT=='sq'?LQ:LD):m=='p'?LP:m=='s'?LS:LT;
- document.getElementById('cap').innerHTML = m=='c'?('Ad-valorem: each parcel pays rate × its assessed value. <i>'+rateNote()+'</i>'):m=='b'?CAPb():m=='o'?CAPo:m=='d'?(ALT=='sq'?CAPq:CAPd):m=='p'?CAPp:m=='s'?CAPs:CAPt;
+ document.getElementById('legend').innerHTML = m=='c'?LC:m=='b'?(DEN=='bill'?LB:LBc):m=='o'?LO:m=='a'?LA:m=='d'?(ALT=='sq'?LQ:LD):m=='p'?LP:m=='s'?LS:LT;
+ document.getElementById('cap').innerHTML = m=='c'?('Ad-valorem: each parcel pays rate × its assessed value. <i>'+rateNote()+'</i>'):m=='b'?CAPb():m=='o'?CAPo:m=='a'?CAPa:m=='d'?(ALT=='sq'?CAPq:CAPd):m=='p'?CAPp:m=='s'?CAPs:CAPt;
  document.getElementById('stat').innerHTML = stat(m);
 }
 function setDen(d){ DEN=d; document.getElementById('d_bill').className=d=='bill'?'on':''; document.getElementById('d_city').className=d=='city'?'on':''; mode('b'); }
@@ -413,6 +435,7 @@ map.on('load',()=>{
          :(p.xy?'<br><span style="color:#777">ownership transferred in '+p.xy+'; this name may predate it</span>':'')):''))
      +(p.yb?'<br>built: '+p.yb:'')+(p.ub?' &middot; '+p.ub.replace(/_/g,' '):'')
      +(p.oo?'<br><span style="color:#1a9850">owner-occupied</span> (homeowner\\'s exemption)':'<br><span style="color:#c0392b">rental / non-owner-occupied</span>')
+     +(p.mc?'<br>tax bill mails to: '+p.mc+' <span style="color:#777">(County, Nov 2026)</span>':'')
      +'<br>assessed value: '+usd(p.v*1000)
      +'<hr style="margin:5px 0;border:none;border-top:1px solid #ddd">'
      +'your Measure U bond cost: <b>'+usd(p.v*RATE/100)+'/yr</b> <span style="color:#777">('+rateLbl()+')</span>'

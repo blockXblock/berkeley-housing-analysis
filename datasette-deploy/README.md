@@ -15,7 +15,7 @@ or "individual" (applicants); Rent Board tenancy dates are shown as the year. Th
 |---|---|
 | projects | 1,551 |
 | timeline | 12,187 |
-| people | 12,867 |
+| people | 13,072 |
 | businesses | 282 |
 | city_records | 9,290 |
 | approval_times | 389 |

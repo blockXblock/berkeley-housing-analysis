@@ -173,6 +173,35 @@ def mailing_key(r):
     return re.sub(r"[^A-Z0-9 |]", "", "|".join(parts).upper())
 
 
+LIVE_PARCELS = "Parcels"   # the County's LIVE parcel feed (berkeley.db's source): current mailing address, no names
+
+
+def live_mailing(raw):
+    """capn -> the CURRENT mailing address from the live Parcels feed (John, 2026-11-02: "switch to the live mailing
+    addresses"). The roll's mailing address is a year old (the roll is a vintage); the Parcels layer is edited
+    continuously. Same four parts and the same key as the roll, so portfolios and absentee read either source."""
+    out = {}
+    for r in raw:
+        cp = canon(r.get("PrintParcel") or r.get("APN"))
+        if not cp or not s(r.get("MailingAddressStreet")):
+            continue
+        m = {"Mailing_Address_Street": r.get("MailingAddressStreet"), "Mailing_Address_Unit": r.get("MailingAddressUnit"),
+             "Mailing_Address_City_State": r.get("MailingAddressCityState"), "Mailing_Address_Zip": r.get("MailingAddressZip")}
+        out[cp] = dict(mailing_city_state=s(m["Mailing_Address_City_State"]), mailing_key=mailing_key(m))
+    return out
+
+
+def with_live_mailing(roll, live, roll_name):
+    """Copies of the roll rows whose mailing fields are the live feed's where it has one (the roll's otherwise), each
+    tagged with its source. assessor_roll itself stays the roll as published -- only the SIGNALS read the overlay."""
+    tag_roll = "roll_" + roll_name.replace(ROLL_PREFIX, "")
+    out = []
+    for r in roll:
+        lv = live.get(r["capn"])
+        out.append({**r, **lv, "mailing_source": "parcels_live"} if lv else {**r, "mailing_source": tag_roll})
+    return out
+
+
 # ---------------------------------------------------------------- derive
 def build_roll(raw, roll_name):
     out, bad_apn, seen = [], 0, set()
@@ -360,7 +389,7 @@ def build_signals(roll, transfers, city, portfolios, licences):
             capn=r["capn"], situs_address=r["situs_address"],
             owner_occupied_hoex=occ, other_exemption=int((r["otex"] or 0) > 0),
             absentee_mailing=absentee, mailing_key=mk,
-            mailing_city_state=r["mailing_city_state"],
+            mailing_city_state=r["mailing_city_state"], mailing_source=r.get("mailing_source"),
             portfolio_parcels=portfolio.get(mk, 0) if mk else None,
             # Only 'single_owner' may be described to the public as one owner's holdings.
             portfolio_class=pcls, portfolio_distinct_names_2017=pdist,
@@ -480,13 +509,20 @@ def main():
     raw_tr = fetch_all(TRANSFERS, f"city_name LIKE '{a.city}%'")
     roll, bad1 = build_roll(raw_roll, roll_svc)
     transfers, bad2 = build_transfers(raw_tr)
-    portfolios, n_names = classify_portfolios(roll)
+    pm = layer_meta(LIVE_PARCELS)
+    live = live_mailing(fetch_all(LIVE_PARCELS, f"SitusCity='{a.city}'"))
+    sroll = with_live_mailing(roll, live, roll_svc)
+    moved = sum(1 for r, x in zip(roll, sroll) if x["mailing_source"] == "parcels_live" and x["mailing_key"] != r["mailing_key"])
+    print(f"live mailing ({LIVE_PARCELS}, county edited {pm['published']}): {len(live):,} parcels; "
+          f"{sum(x['mailing_source'] == 'parcels_live' for x in sroll):,} of {len(roll):,} roll parcels take it; "
+          f"{moved:,} mailing addresses differ from the roll's")
+    portfolios, n_names = classify_portfolios(sroll)
     if n_names is None:
         print(f"  NOTE: {OWNERS_2017} absent — portfolios cannot be validated (class='unchecked')")
     licences = load_licences()
     if not licences:
         print(f"  NOTE: {LICENCES} absent — no named-owner layer (named_owner_source='none')")
-    signals = build_signals(roll, transfers, a.city, portfolios, licences)
+    signals = build_signals(sroll, transfers, a.city, portfolios, licences)
     if bad1 or bad2:
         print(f"  (skipped un-canonicalizable APNs: {bad1} roll, {bad2} transfer rows)")
 
@@ -510,7 +546,7 @@ def main():
     if not a.commit:
         print(f"\nPREVIEW ONLY — nothing written. --commit would write to {DB}:")
         print(f"  assessor_roll      {len(roll):,} rows\n  ownership_transfers {len(transfers):,} rows"
-              f"\n  owner_signals      {len(signals):,} rows\n  source_provenance   2 rows")
+              f"\n  owner_signals      {len(signals):,} rows\n  source_provenance   3 rows")
         return
 
     if not ok:
@@ -532,7 +568,10 @@ def main():
                  "VINTAGE roll, a year behind the live Parcels feed — historical panel, not current values. "
                  "mailing_effective_date is NOT tenure. No owner names: attention_name is 0% populated."),
                 ("ownership_transfers", TRANSFERS, tm["published"], len(transfers),
-                 "Two-year rolling window; transferor/transferee rows collapsed per document. No names.")]]
+                 "Two-year rolling window; transferor/transferee rows collapsed per document. No names."),
+                ("owner_signals.mailing", LIVE_PARCELS, pm["published"], len(live),
+                 "Mailing address for absentee and portfolio signals: the LIVE Parcels feed where it has one "
+                 "(mailing_source='parcels_live'), else the roll's. No names.")]]
 
     con = sqlite3.connect(DB)
     con.isolation_level = None

@@ -84,6 +84,12 @@ def main():
                      sqlite3.connect("databases/parcel_facts.db"))
     p = p.merge(pf.drop_duplicates("capn"), on="capn", how="left")
     p["owner_occupied"] = p.owner_occupied.fillna(0).astype(int)
+    # OWNER NAMES ARE TWO VINTAGES, and the card says which (John, 2026-11-02). parcel_facts.owner_name is the City's
+    # TaxParcel layer, frozen 2017-11-09 (gen_ownership_map.py's 2026-09-07 correction); the County publishes no names.
+    # Where a 2025 City rental licence names the owner (owner_signals, ~10% of parcels), that current name leads.
+    lic = pd.read_sql("SELECT capn, named_owner AS lic_owner FROM owner_signals WHERE named_owner_source LIKE "
+                      "'business_licence%'", sqlite3.connect("databases/parcel_facts.db"))
+    p = p.merge(lic.drop_duplicates("capn"), on="capn", how="left")
 
     # ---- (a) Prop 13 position: IMPORT the scorer, never re-derive (scripts/tax_incidence/score_prop13.py) ----
     from scripts.tax_incidence import score_prop13 as sp
@@ -116,10 +122,13 @@ def main():
     # ---- OFFICIAL figures: single source of truth is B2050BIS's reconciliation baseline (CONTRACT: the map
     #      READS official numbers, never hardcodes them). Fallback to the 5%/30yr assumption if it's absent. ----
     import glob
-    BASELINE = sorted(glob.glob("data/baselines/measure_u_reconciliation_baseline_*.json"))[-1]
+    # LAYERED, oldest first (2026-11-02): the 2026-10-03_v4 re-baseline carries only what JN-MeasureU derives; it
+    # dropped rate_today_avg_100k and existing_city_go_rate_100k, which the tax_incidence session appended to the
+    # 2026-09-16 file. Reading only the newest file made "today avg" fall back to the peak rate ($67 for $50). A later
+    # file overrides the keys it HAS; a key it lacks keeps its last recorded value.
     OFF = {}
-    if os.path.exists(BASELINE):
-        _b = json.load(open(BASELINE)); OFF = {**_b.get("official", {}), **_b.get("derived", {})}
+    for BASELINE in sorted(glob.glob("data/baselines/measure_u_reconciliation_baseline_*.json")):
+        _b = json.load(open(BASELINE)); OFF.update({**_b.get("official", {}), **_b.get("derived", {})})
 
     # ---- the levy math (today's-base rate reconciled to the baseline; else 5%/30yr) ----
     tot_av = p.TotalNetValue.sum()
@@ -218,7 +227,8 @@ def main():
     def _s(v): return "" if pd.isna(v) else str(v)
     feats = [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(x, 5), round(y, 5)]},
               "properties": {"v": int(av / 1000), "c": int(c), "d": int(d), "t": int(t) if pd.notna(t) else -1,
-                             "a": a, "own": _s(_display_owner(ow)), "ot": _s(otp), "ub": _s(ub),
+                             "a": a, "own": _s(_display_owner(ow)), "lo": _s(_display_owner(lo)) if pd.notna(lo) else "",
+                             "ot": _s(otp), "ub": _s(ub),
                              "yb": int(yb) if pd.notna(yb) else 0, "oo": int(oo),
                              "sq": int(sqf) if pd.notna(sqf) else 0, "ds": int(dsq) if pd.notna(dsq) else 0,
                              "pd": round(float(pdisc), 2) if (pd.notna(pdisc) and pref == "block") else -9,
@@ -226,9 +236,9 @@ def main():
                              "sy": int(sy), "sv": int(sv) if (pd.notna(sv) and sv > 0) else 0,
                              "xy": int(xy) if not sy else 0,
                              "bl": int(bl), "cl": int(cl), "cg": int(cg)}}
-             for x, y, av, c, d, t, a, ow, otp, ub, yb, oo, sqf, dsq, pdisc, pref, pben, sy, sv, xy, bl, cl, cg in zip(
+             for x, y, av, c, d, t, a, ow, lo, otp, ub, yb, oo, sqf, dsq, pdisc, pref, pben, sy, sv, xy, bl, cl, cg in zip(
                  p.Longitude, p.Latitude, p.TotalNetValue, p.cost_av, p.delta, p.tenure, p.addr,
-                 p.owner_name, p.owner_type, p.use_bucket, p.build_year, p.owner_occupied,
+                 p.owner_name, p.lic_owner, p.owner_type, p.use_bucket, p.build_year, p.owner_occupied,
                  p.sqft, p.delta_sq, p.p13_disc, p.p13_ref, p.p13_ben, p.sold_yr, p.sold_val, p.xfer_yr,
                  p.bill, p.city_levies, p.city_go)]
     blk_feats = [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(r.lon, 5), round(r.lat, 5)]},
@@ -396,7 +406,11 @@ map.on('load',()=>{
    const q=encodeURIComponent(a+' Berkeley CA');
    new maplibregl.Popup().setLngLat(e.lngLat).setHTML(
      '<b>'+a+'</b>'
-     +(p.own?'<br>owner: '+p.own+(p.ot?' <span style="color:#777">('+p.ot+')</span>':''):'')
+     +(p.lo?'<br>owner: '+p.lo+' <span style="color:#777">(2025 City rental licence)</span>'
+        +(p.own&&p.own!==p.lo?'<br><span style="color:#777">owner of record in 2017: '+p.own+'</span>':'')
+       :(p.own?'<br>owner of record in 2017: '+p.own+(p.ot?' <span style="color:#777">('+p.ot+')</span>':'')
+        +(p.sy?'<br><span style="color:#c0392b">sold in '+p.sy+'; this name predates the sale</span>'
+         :(p.xy?'<br><span style="color:#777">ownership transferred in '+p.xy+'; this name may predate it</span>':'')):''))
      +(p.yb?'<br>built: '+p.yb:'')+(p.ub?' &middot; '+p.ub.replace(/_/g,' '):'')
      +(p.oo?'<br><span style="color:#1a9850">owner-occupied</span> (homeowner\\'s exemption)':'<br><span style="color:#c0392b">rental / non-owner-occupied</span>')
      +'<br>assessed value: '+usd(p.v*1000)

@@ -5,6 +5,18 @@
 
 ---
 
+## 2026-11-02 — Bond map owner names labelled by vintage; Assessor roll request drafted
+- **Finding:** the Measure U bond map's VALUES are current (berkeley.db, Feb-2026 County feed; 1146 Keeler $2,411,800)
+  but its OWNER NAMES are the City TaxParcel layer frozen 2017-11-09; nothing newer was thrown away (the County
+  publishes no names; gen_ownership_map.py's 2026-09-07 correction). 14,481 / 29,134 parcels recorded a document since.
+- **Map (`529df5af`, dev; not deployed):** a 2025 City rental-licence name leads where present (2,887 parcels); else
+  "owner of record in 2017"; "sold in YYYY; this name predates the sale" on 1,135 priced 2023-25 sales. **Latent bug
+  fixed:** gen_bond_incidence read only the newest Measure U baseline (2026-10-03_v4), which lacks
+  rate_today_avg_100k, so any regeneration since 10-03 would have shown "today avg" $67 (the peak) for $50; baselines
+  now layer oldest-first (the served page was generated before 10-03 and is right).
+- **Draft:** `notes/2026-11-02_cpra_alameda_assessor_secured_roll.md` — current secured roll with owner names, via the
+  County's NextRequest portal to the Assessor (or its paid roll-data product). John submits.
+
 ## 2026-10-31 — SWAPPED: live v4 = b93c51c1 (inspection refresh + S007); site regenerated (dev `7cf9eb76`)
 - John ran the swap (my cp was denied by permissions). Snapshot `databases/keep_snapshot_2026-10-31_pre-inspection-
   refresh.db` (sha 1591bcbd, integrity ok). Live: sha **b93c51c1853f58cf**, r--r--r--, integrity ok; completed 919,

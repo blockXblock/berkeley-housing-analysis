@@ -53,6 +53,11 @@ at the Assessor's public records section in Oakland. Fee amount not confirmed; c
 
 ## After submitting
 - **Filed 2026-11-02: #26-1199** (alamedacountyca.nextrequest.com, department Assessor).
+- **2026-11-03: CLOSED with a fee offer, no files.** Staff: the secured/unsecured roll for the WHOLE county on CD or USB,
+  **$20.00 per roll year**, by check/cashier's check/money order payable to Alameda County Assessor, mailed to 1221 Oak St.,
+  Room 145, Oakland, CA 94612 (out-of-state checks must clear first). Free alternative they cite: the secured roll on
+  data.acgov.org, "excluding ownership information" (= the Secured_Tax_Roll layer we already pull). Next: John confirms via
+  the thread that names + mailing are included, which roll year, and the format/layout, then mails the check.
 - Log the request number and date here and in `data/raw/cpra-downloads/README.md` (or a new
   `data/raw/alameda_assessor/README.md` for County productions).
 - Watch Gmail for the County's NextRequest mail (memory: fulfillments have sat unfetched for weeks).

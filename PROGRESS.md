@@ -27,7 +27,8 @@
 - **Datasette DEPLOYED 2026-11-02** (flyctl, berkeley-housing.fly.dev): the 10-31 regenerated DBs (people 13,072,
   verified live = local) + the 10-27 robots.txt (datasette-block-robots), which had been committed but not deployed.
 - **CPRA filed 2026-11-02: City #26-3442** (BP report 2026-01-01 to date). + **#26-3443** (recurring permit-data export/policy);
-  **County #26-1199** (Assessor secured roll with owner names). All three open; cloud routine trig_01G7tKJkK1GwhMi7FqGdB2ti
+  **County #26-1199** (Assessor secured roll with owner names) CLOSED 11-03 with an offer: whole-county roll,
+  $20/roll-year, mailed check; John to confirm names/year/format in the thread, then buy. All three open; cloud routine trig_01G7tKJkK1GwhMi7FqGdB2ti
   checks Gmail Mon+Thu 8am PT and emails John only when something arrives (portal cityofberkeleyca.nextrequest.com; County alamedacountyca.nextrequest.com).
 - **Draft:** `notes/2026-11-02_cpra_alameda_assessor_secured_roll.md` — current secured roll with owner names, via the
   County's NextRequest portal to the Assessor (or its paid roll-data product). John submits.

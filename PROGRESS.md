@@ -5,6 +5,20 @@
 
 ---
 
+## 2026-11-27 — Scratch chain-build DBs archived to T7; machine swap M1 → M2 in progress
+- **Scratch DBs moved (John: "go"):** 26 superseded v4 chain-build `.db` files (5.52 GB) from 14 `scratch/` folders
+  (2026-07-02, 09-26_writetest, 09-28_evidence, 09-29_phase1/2/3, 09-30_cycle2/lineage/phase4/phase5/projects/rulings,
+  10-13_rebuild, 10-31_rebuild) → `/Volumes/T7-2026/berkeley-data-scratch-archive/<same path>`. sha256 verified before
+  each local delete and re-verified from T7 (26/26). Each folder keeps a `MOVED_TO_T7.txt` stub (name, sha, size, dest);
+  full list in `MANIFEST.jsonl` on the T7. Notebooks, scripts, JSON and harvests stayed. `09-30_lineage` went too: live
+  `parcel_lineage` = 5,352 rows identical to it (checked here and by session 9e). Live v4 untouched (b93c51c1).
+  Baselines/PROGRESS paths that name these builds now resolve to the stubs.
+- **dev pushed** (John, 18 commits through `d9493aa1`).
+- **Machine swap:** John's account moves to Linda's M2 Air (24 GB / 512 GB) by Migration Assistant; Linda's M2 is backed
+  up (encrypted TM volume "Linda Backup" on T7-2026). **First session on the M2: verify before the M1 is erased** — v4
+  sha b93c51c1 + integrity_check, dev == origin/dev, `.venv`, Datasette, T7 mounts. Plan + checklist: memory
+  `mac-swap-m1-to-m2.md`.
+
 ## 2026-11-02 — Bond map owner names labelled by vintage; Assessor roll request drafted
 - **Finding:** the Measure U bond map's VALUES are current (berkeley.db, Feb-2026 County feed; 1146 Keeler $2,411,800)
   but its OWNER NAMES are the City TaxParcel layer frozen 2017-11-09; nothing newer was thrown away (the County

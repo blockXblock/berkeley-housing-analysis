@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-02654",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00IRV&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:17:23.472454",
+  "extraction_timestamp": "2026-12-02T19:26:31.368799",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -107,6 +107,38 @@
       "date": "09/17/2026",
       "time": "02:05 PM",
       "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4010 Underground/Underfloor",
+      "inspection_id": "1181708",
+      "date": "10/28/2026",
+      "time": "04:08 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1185871",
+      "date": "11/05/2026",
+      "time": "11:28 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1110 Exterior Sheating",
+      "inspection_id": "1194304",
+      "date": "11/20/2026",
+      "time": "12:14 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1100 Exterior Shear Wall",
+      "inspection_id": "1196300",
+      "date": "11/20/2026",
+      "time": "12:14 PM",
+      "inspector": "Eric Cabana"
     }
   ],
   "errors": [
@@ -116,9 +148,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 3,
-    "unique_inspection_count": 13,
-    "page_content_length": 558782,
-    "extraction_duration_seconds": 35.1
+    "total_pages": 4,
+    "unique_inspection_count": 17,
+    "page_content_length": 588723,
+    "extraction_duration_seconds": 35.7
   }
 }

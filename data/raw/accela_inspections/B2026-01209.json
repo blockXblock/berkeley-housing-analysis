@@ -1,0 +1,60 @@
+{
+  "permit_number": "B2026-01209",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB26&capID2=00000&capID3=00CK2&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:24:56.394973",
+  "extraction_method": "playwright_v2",
+  "inspections": [
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4010 Underground/Underfloor",
+      "inspection_id": "1169302",
+      "date": "10/06/2026",
+      "time": "08:49 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1171385",
+      "date": "10/13/2026",
+      "time": "07:00 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1030 Anchor Bolt and Hold Down",
+      "inspection_id": "1171386",
+      "date": "10/13/2026",
+      "time": "07:02 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1040 Slab/Concrete floor",
+      "inspection_id": "1171387",
+      "date": "10/13/2026",
+      "time": "07:03 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2010 UFER",
+      "inspection_id": "1171388",
+      "date": "10/13/2026",
+      "time": "07:03 AM",
+      "inspector": "FR"
+    }
+  ],
+  "errors": [
+    "Timeout waiting for inspection table"
+  ],
+  "metadata": {
+    "final_pagination_state": "last_page",
+    "page_title": "City of Berkeley",
+    "requires_auth": false,
+    "total_pages": 1,
+    "unique_inspection_count": 5,
+    "page_content_length": 537980,
+    "extraction_duration_seconds": 32.73
+  }
+}

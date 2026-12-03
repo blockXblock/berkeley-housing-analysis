@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-02361",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00HPK&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:15:26.374014",
+  "extraction_timestamp": "2026-12-02T19:19:11.347065",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -203,6 +203,38 @@
       "date": "10/14/2026",
       "time": "12:34 PM",
       "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1178660",
+      "date": "10/21/2026",
+      "time": "10:04 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Mechanical 3020 Mechanical Rough",
+      "inspection_id": "1179306",
+      "date": "10/21/2026",
+      "time": "10:05 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1187619",
+      "date": "11/06/2026",
+      "time": "10:54 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1191158",
+      "date": "11/17/2026",
+      "time": "07:34 AM",
+      "inspector": "E"
     }
   ],
   "errors": [
@@ -212,9 +244,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 5,
-    "unique_inspection_count": 25,
-    "page_content_length": 628057,
-    "extraction_duration_seconds": 35.58
+    "total_pages": 6,
+    "unique_inspection_count": 29,
+    "page_content_length": 590314,
+    "extraction_duration_seconds": 36.09
   }
 }

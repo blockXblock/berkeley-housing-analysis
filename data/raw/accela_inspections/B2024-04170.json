@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-04170",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00MOS&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:27:08.463044",
+  "extraction_timestamp": "2026-12-02T19:07:22.985230",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -19,6 +19,30 @@
       "date": "10/15/2026",
       "time": "12:36 PM",
       "inspector": "J"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1110 Exterior Sheating",
+      "inspection_id": "1201102",
+      "date": "12/01/2026",
+      "time": "11:19 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1100 Exterior Shear Wall",
+      "inspection_id": "1198662",
+      "date": "12/01/2026",
+      "time": "11:19 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1130 Roof Sheathing Nailing",
+      "inspection_id": "1198381",
+      "date": "12/01/2026",
+      "time": "11:20 AM",
+      "inspector": "Eric Cabana"
     }
   ],
   "errors": [
@@ -29,8 +53,8 @@
     "page_title": "City of Berkeley",
     "requires_auth": false,
     "total_pages": 1,
-    "unique_inspection_count": 2,
-    "page_content_length": 472344,
-    "extraction_duration_seconds": 33.5
+    "unique_inspection_count": 5,
+    "page_content_length": 503710,
+    "extraction_duration_seconds": 32.8
   }
 }

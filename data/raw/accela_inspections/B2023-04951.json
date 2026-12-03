@@ -1,7 +1,7 @@
 {
   "permit_number": "B2023-04951",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB23&capID2=00000&capID3=00MCV&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T14:09:59.136348",
+  "extraction_timestamp": "2026-12-02T18:19:44.867707",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -155,6 +155,94 @@
       "date": "10/13/2026",
       "time": "03:17 PM",
       "inspector": "Lutfi Maaz"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1174228",
+      "date": "10/20/2026",
+      "time": "02:21 PM",
+      "inspector": "Lutfi Maaz"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1178748",
+      "date": "10/20/2026",
+      "time": "02:22 PM",
+      "inspector": "Lutfi Maaz"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1130 Roof Sheathing Nailing",
+      "inspection_id": "1174437",
+      "date": "10/21/2026",
+      "time": "12:38 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1130 Roof Sheathing Nailing",
+      "inspection_id": "1179662",
+      "date": "10/27/2026",
+      "time": "12:18 PM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1178749",
+      "date": "10/29/2026",
+      "time": "12:30 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1100 Exterior Shear Wall",
+      "inspection_id": "1184623",
+      "date": "10/29/2026",
+      "time": "12:34 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1090 Interior Shear Wall",
+      "inspection_id": "1184307",
+      "date": "10/29/2026",
+      "time": "12:34 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1184425",
+      "date": "11/03/2026",
+      "time": "11:49 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1090 Interior Shear Wall",
+      "inspection_id": "1184424",
+      "date": "11/03/2026",
+      "time": "11:50 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1110 Exterior Sheating",
+      "inspection_id": "1184423",
+      "date": "11/03/2026",
+      "time": "11:50 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1100 Exterior Shear Wall",
+      "inspection_id": "1184422",
+      "date": "11/03/2026",
+      "time": "11:51 AM",
+      "inspector": "Eric Cabana"
     }
   ],
   "errors": [
@@ -164,9 +252,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 4,
-    "unique_inspection_count": 19,
-    "page_content_length": 764099,
-    "extraction_duration_seconds": 36.44
+    "total_pages": 6,
+    "unique_inspection_count": 30,
+    "page_content_length": 769924,
+    "extraction_duration_seconds": 38.95
   }
 }

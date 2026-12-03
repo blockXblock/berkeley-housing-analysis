@@ -1,7 +1,7 @@
 {
   "permit_number": "B2026-00962",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB26&capID2=00000&capID3=00AP1&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:45:15.616104",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB26&capID2=00000&capID3=00AP1&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:35:31.819083",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -251,6 +251,102 @@
       "date": "09/14/2026",
       "time": "11:43 AM",
       "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1185889",
+      "date": "11/04/2026",
+      "time": "03:36 PM",
+      "inspector": "Oscar  Vega"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1185888",
+      "date": "11/04/2026",
+      "time": "03:36 PM",
+      "inspector": "Oscar  Vega"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1185887",
+      "date": "11/04/2026",
+      "time": "03:36 PM",
+      "inspector": "Oscar  Vega"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1185886",
+      "date": "11/04/2026",
+      "time": "03:36 PM",
+      "inspector": "Oscar  Vega"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1185890",
+      "date": "11/06/2026",
+      "time": "10:11 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1185891",
+      "date": "11/06/2026",
+      "time": "10:11 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1185892",
+      "date": "11/06/2026",
+      "time": "10:11 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1185893",
+      "date": "11/06/2026",
+      "time": "10:11 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1191181",
+      "date": "11/10/2026",
+      "time": "02:46 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1190662",
+      "date": "11/10/2026",
+      "time": "02:46 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1191380",
+      "date": "11/10/2026",
+      "time": "02:46 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1190387",
+      "date": "11/10/2026",
+      "time": "02:47 PM",
+      "inspector": "SR"
     }
   ],
   "errors": [
@@ -260,9 +356,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 7,
-    "unique_inspection_count": 31,
-    "page_content_length": 585520,
-    "extraction_duration_seconds": 36.39
+    "total_pages": 9,
+    "unique_inspection_count": 43,
+    "page_content_length": 663910,
+    "extraction_duration_seconds": 39.97
   }
 }

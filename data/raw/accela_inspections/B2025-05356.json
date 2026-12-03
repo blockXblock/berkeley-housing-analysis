@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-05356",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00QR4&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:36:40.754580",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00QR4&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:32:49.538814",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -179,6 +179,22 @@
       "date": "10/08/2026",
       "time": "12:29 PM",
       "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4050 Gas Test",
+      "inspection_id": "1177827",
+      "date": "10/22/2026",
+      "time": "10:25 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1177826",
+      "date": "10/22/2026",
+      "time": "10:28 AM",
+      "inspector": "Eric Cabana"
     }
   ],
   "errors": [
@@ -189,8 +205,8 @@
     "page_title": "City of Berkeley",
     "requires_auth": false,
     "total_pages": 5,
-    "unique_inspection_count": 22,
-    "page_content_length": 655194,
-    "extraction_duration_seconds": 36.38
+    "unique_inspection_count": 24,
+    "page_content_length": 639568,
+    "extraction_duration_seconds": 37.02
   }
 }

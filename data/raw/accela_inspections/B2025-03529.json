@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-03529",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00LRJ&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T13:53:15.863317",
+  "extraction_timestamp": "2026-12-02T20:06:47.835145",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -163,6 +163,222 @@
       "date": "10/19/2026",
       "time": "11:11 AM",
       "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1175942",
+      "date": "10/20/2026",
+      "time": "03:44 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1175943",
+      "date": "10/21/2026",
+      "time": "03:43 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1175944",
+      "date": "10/22/2026",
+      "time": "02:24 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1176141",
+      "date": "10/23/2026",
+      "time": "03:13 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1175981",
+      "date": "10/26/2026",
+      "time": "07:22 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1175982",
+      "date": "10/27/2026",
+      "time": "07:55 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1176299",
+      "date": "10/28/2026",
+      "time": "04:09 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1175983",
+      "date": "10/29/2026",
+      "time": "06:52 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1175984",
+      "date": "10/30/2026",
+      "time": "03:31 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1184146",
+      "date": "11/03/2026",
+      "time": "06:26 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1184147",
+      "date": "11/04/2026",
+      "time": "03:47 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1184148",
+      "date": "11/05/2026",
+      "time": "06:43 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1184149",
+      "date": "11/06/2026",
+      "time": "09:03 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2020 Underground / Under Floor",
+      "inspection_id": "1189905",
+      "date": "11/06/2026",
+      "time": "09:04 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1184150",
+      "date": "11/09/2026",
+      "time": "06:05 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189299",
+      "date": "11/10/2026",
+      "time": "03:35 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189300",
+      "date": "11/12/2026",
+      "time": "07:58 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189301",
+      "date": "11/16/2026",
+      "time": "07:21 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189303",
+      "date": "11/16/2026",
+      "time": "12:51 PM",
+      "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2020 Underground / Under Floor",
+      "inspection_id": "1195660",
+      "date": "11/17/2026",
+      "time": "06:52 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189980",
+      "date": "11/17/2026",
+      "time": "06:54 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189981",
+      "date": "11/18/2026",
+      "time": "06:59 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189982",
+      "date": "11/19/2026",
+      "time": "10:28 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189983",
+      "date": "11/20/2026",
+      "time": "02:27 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189984",
+      "date": "11/23/2026",
+      "time": "02:45 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1189985",
+      "date": "11/25/2026",
+      "time": "07:34 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1190259",
+      "date": "11/24/2026",
+      "time": "07:20 AM",
+      "inspector": "FR"
     }
   ],
   "errors": [
@@ -172,9 +388,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 4,
-    "unique_inspection_count": 20,
-    "page_content_length": 734432,
-    "extraction_duration_seconds": 45.84
+    "total_pages": 10,
+    "unique_inspection_count": 47,
+    "page_content_length": 784422,
+    "extraction_duration_seconds": 42.32
   }
 }

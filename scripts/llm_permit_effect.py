@@ -87,6 +87,28 @@ def records(permits):
     return out
 
 
+def capdetail_records(path, permits):
+    """2026-12-02 (John: "Use Accela dates"): a permit in NO CPRA file -- issued after the last production -- is read
+    from its Accela CapDetail page instead, shaped as the CPRA fields the question uses. Only what the page states:
+    no Work Type / units columns are invented (the page has none); the description carries the scope, as it does for
+    most CPRA rows. '_record_source' tells the model and the evidence file where the record came from."""
+    import sys as _s
+    _s.path.insert(0, str(ROOT))
+    from scripts.v4.stage_methods import accela_issued_date
+    out = {}
+    for line in open(path):
+        r = json.loads(line)
+        pn = r.get("record")
+        if pn not in permits:
+            continue
+        day = accela_issued_date(r)
+        rec = {"PermitNumber": pn, "Record Type": r.get("record_type"), "Issuance Status": r.get("record_status"),
+               "Issuance Date": day, "Address": r.get("work_location"), "WorkDescription": r.get("description"),
+               "_record_source": "Accela CapDetail page (not in the CPRA permit report)"}
+        out[pn] = {k: v for k, v in rec.items() if v}
+    return out
+
+
 EFFECTS = {  # the same five outcomes the Sonnet question asks for, stated as Jev choice criteria
     "creates": "This permit's own scope builds new dwelling units (net new).",
     "alters": "Work on existing buildings that adds no dwelling unit.",
@@ -163,6 +185,7 @@ def main():
     ap.add_argument("--pack", type=int, default=1, help="permits per request")
     ap.add_argument("--trim", action="store_true", help="send only housing-relevant fields, compact JSON")
     ap.add_argument("--no-rules", action="store_true", help="control run: omit DEFINITIONS to measure cold ability")
+    ap.add_argument("--capdetail", help="CapDetail jsonl: read permits in no CPRA file from their Accela page (2026-12-02)")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     state = out / "batch_state.json"
@@ -179,6 +202,8 @@ def main():
         rules = "" if a.no_rules else DEFINITIONS
         permits = list(dict.fromkeys(pd.read_csv(a.permits, dtype=str).permit))
         recs = records(permits)
+        if a.capdetail:   # CPRA first; the page only for permits no CPRA file holds
+            recs.update({k: v for k, v in capdetail_records(a.capdetail, set(permits) - set(recs)).items()})
         missing = [p for p in permits if p not in recs]
         def show(p):
             r = {k: v for k, v in recs[p].items() if not a.trim or k in TRIM}

@@ -1,7 +1,7 @@
 {
   "permit_number": "B2023-00581",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB23&capID2=00000&capID3=005EA&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T15:47:52.441598",
+  "extraction_timestamp": "2026-12-02T20:33:29.020521",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -379,6 +379,70 @@
       "date": "09/03/2026",
       "time": "03:30 PM",
       "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1183825",
+      "date": "10/30/2026",
+      "time": "11:49 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1183822",
+      "date": "10/30/2026",
+      "time": "11:48 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1183824",
+      "date": "10/30/2026",
+      "time": "11:50 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1183823",
+      "date": "10/30/2026",
+      "time": "11:50 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1191142",
+      "date": "11/13/2026",
+      "time": "11:29 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1191145",
+      "date": "11/13/2026",
+      "time": "11:30 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1191144",
+      "date": "11/13/2026",
+      "time": "11:30 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1191143",
+      "date": "11/13/2026",
+      "time": "11:30 AM",
+      "inspector": "Eric Cabana"
     }
   ],
   "errors": [
@@ -388,9 +452,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 10,
-    "unique_inspection_count": 47,
-    "page_content_length": 709338,
-    "extraction_duration_seconds": 38.61
+    "total_pages": 11,
+    "unique_inspection_count": 55,
+    "page_content_length": 767154,
+    "extraction_duration_seconds": 48.01
   }
 }

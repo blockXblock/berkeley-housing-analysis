@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-04070",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00N7N&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T14:28:53.328748",
+  "extraction_timestamp": "2026-12-02T18:25:15.025607",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -163,6 +163,62 @@
       "date": "10/15/2026",
       "time": "03:35 PM",
       "inspector": "FM"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4020 Plumbing Rough",
+      "inspection_id": "1176105",
+      "date": "10/20/2026",
+      "time": "04:14 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1177779",
+      "date": "10/21/2026",
+      "time": "11:12 AM",
+      "inspector": "Chris  Bazil"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1179310",
+      "date": "10/26/2026",
+      "time": "10:04 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1090 Interior Shear Wall",
+      "inspection_id": "1181099",
+      "date": "10/27/2026",
+      "time": "03:56 PM",
+      "inspector": "Chris  Bazil"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1090 Interior Shear Wall",
+      "inspection_id": "1182822",
+      "date": "10/30/2026",
+      "time": "12:10 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1190389",
+      "date": "11/13/2026",
+      "time": "08:05 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1193219",
+      "date": "11/13/2026",
+      "time": "02:52 PM",
+      "inspector": "Yvette Madrid"
     }
   ],
   "errors": [
@@ -172,9 +228,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 4,
-    "unique_inspection_count": 20,
-    "page_content_length": 684709,
-    "extraction_duration_seconds": 34.72
+    "total_pages": 6,
+    "unique_inspection_count": 27,
+    "page_content_length": 654688,
+    "extraction_duration_seconds": 36.05
   }
 }

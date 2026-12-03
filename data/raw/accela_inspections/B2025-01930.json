@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-01930",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00FUV&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:07:39.216998",
+  "extraction_timestamp": "2026-12-02T19:16:43.753414",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -123,6 +123,14 @@
       "date": "09/24/2026",
       "time": "02:31 PM",
       "inspector": "J"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1160 Exterior Lath",
+      "inspection_id": "1180349",
+      "date": "10/27/2026",
+      "time": "01:57 PM",
+      "inspector": "J"
     }
   ],
   "errors": [
@@ -132,9 +140,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 3,
-    "unique_inspection_count": 15,
-    "page_content_length": 585642,
-    "extraction_duration_seconds": 35.91
+    "total_pages": 4,
+    "unique_inspection_count": 16,
+    "page_content_length": 538296,
+    "extraction_duration_seconds": 34.31
   }
 }

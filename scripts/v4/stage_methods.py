@@ -894,6 +894,77 @@ def load_building_professionals(con, harvests=BUILDING_HARVESTS):
     return out
 
 
+BUILDING_ISSUANCE_HARVESTS = (
+    # John, 2026-12-02: "Use Accela dates". The CPRA permit report stops at its production date (2026-07-07); a
+    # building permit the City issued after that (2800 Telegraph's B2025-05618, issued 2026-09-21, foundations poured
+    # in November) was invisible. These are CapDetail pages of housing building permits, read for the City's own
+    # 'Issuance' task.
+    (os.path.join(ROOT, 'data', 'raw', 'accela_capdetail', 'building_issuance_2026-12-02.jsonl'), '2026-12-02',
+     'CapDetail harvest of housing building permits with no CPRA issuance (harvest_capdetail.py --records); raw pages '
+     'pinned in data/raw/accela_capdetail/pages_manifest_2026-12-02_issuance.csv'),
+)
+
+
+def accela_issued_date(rec):
+    """The City's own issuance date on a CapDetail page: the 'Issuance' workflow task marked 'Issued' (latest, if the
+    task was re-marked). None if the page shows no such task -- never inferred from the record status alone."""
+    days = [t.get('status_date') for t in (rec.get('processing_status') or [])
+            if t.get('task') == 'Issuance' and t.get('status') == 'Issued' and t.get('status_date')]
+    return max(days) if days else None
+
+
+def load_building_issuance(con, harvests=BUILDING_ISSUANCE_HARVESTS):
+    """ACCELA ISSUANCE -> 'permit_issued' events, for building permits the CPRA report has NO issuance for.
+    The CPRA report stays the primary source: where it holds a permit_issued event for a permit, the Accela date is
+    NOT loaded (rejected 'cpra issuance present', conserved) -- so a later CPRA production that covers the same permit
+    takes over with no conflict. Each event's raw_payload is the page shaped as the CPRA row's fields the build reads
+    (PermitNumber, Issuance Status, Issuance Date, WorkDescription) plus the page itself under '_capdetail'.
+    A page with no 'Issuance -- Issued' task is rejected with that reason (an issued status with no date is not a
+    date). Returns {file: dict(records, events, rejected)}."""
+    import datetime as dt
+    now = dt.datetime.now(dt.timezone.utc).isoformat()
+    cpra = {k for (k,) in con.execute("SELECT DISTINCT e.source_record_key FROM events e JOIN sources s USING(source_id) "
+                                      "WHERE e.event_type_code='permit_issued' AND s.source_kind != 'accela_capdetail_issuance'")}
+    out = {}
+    try:
+        for path, retrieved, note in harvests:
+            loc = os.path.relpath(path, ROOT)
+            assert not con.execute("SELECT 1 FROM sources WHERE locator=?", (loc,)).fetchone(), f'already loaded: {loc}'
+            recs = [json.loads(l) for l in open(path) if l.strip()]
+            sid = con.execute("INSERT INTO sources (source_kind,locator,retrieved_at,source_asof,checksum,notes) VALUES "
+                              "('accela_capdetail_issuance',?,?,?,?,?)", (loc, retrieved, retrieved, _sha256(path), note)
+                              ).lastrowid
+            ok, rejected = [], []
+            for r in recs:
+                pn = (r.get('record') or '').strip()
+                day = accela_issued_date(r)
+                if not pn:
+                    rejected.append('record with no number'); continue
+                if pn in cpra:
+                    rejected.append(f'{pn}: cpra issuance present'); continue
+                if not day:
+                    rejected.append(f"{pn}: no 'Issuance -- Issued' task (status {r.get('record_status')!r})"); continue
+                y, m, d = day.split('-')
+                payload = {'PermitNumber': pn, 'Issuance Status': 'Issued', 'Issuance Date': f'{m}/{d}/{y}',
+                           'WorkDescription': r.get('description'), '_source': 'accela_capdetail', '_capdetail': r}
+                apn = (r.get('parcels_raw') or [None])[0]
+                ok.append((day, pn, json.dumps(payload), r.get('work_location'), apn, r.get('description')))
+            rid = con.execute("INSERT INTO ingestion_runs (source_id,started_at,rows_in_source,rows_ingested,"
+                              "rows_rejected,rejected_detail,conserved) VALUES (?,?,?,?,?,?,?)",
+                              (sid, now, len(recs), len(ok), len(rejected), '; '.join(rejected)[:2000] or None,
+                               int(len(recs) == len(ok) + len(rejected)))).lastrowid
+            con.executemany("INSERT INTO events (event_type_code,event_date,event_date_precision,source_record_key,"
+                            "source_id,ingestion_run_id,raw_payload,raw_address,raw_apn,raw_description,created_at) VALUES "
+                            "('permit_issued',?,'day',?,?,?,?,?,?,?,?)",
+                            [(day, pn, sid, rid, pl, addr, apn, desc, now) for day, pn, pl, addr, apn, desc in ok])
+            out[os.path.basename(path)] = dict(records=len(recs), events=len(ok), rejected=len(rejected))
+        con.commit()
+    except Exception:
+        con.rollback()
+        raise
+    return out
+
+
 ACCELA_LIST_MANIFEST = os.path.join(ROOT, 'data', 'manifests', 'accela_list_dump_2026-10-01.json')
 
 

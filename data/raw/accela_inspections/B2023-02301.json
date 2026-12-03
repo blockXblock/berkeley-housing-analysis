@@ -1,7 +1,7 @@
 {
   "permit_number": "B2023-02301",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB23&capID2=00000&capID3=00EYD&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T15:53:25.957119",
+  "extraction_timestamp": "2026-12-02T18:51:13.086040",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -411,6 +411,46 @@
       "date": "10/14/2026",
       "time": "02:42 PM",
       "inspector": "FM"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1181819",
+      "date": "10/28/2026",
+      "time": "09:49 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1181821",
+      "date": "10/28/2026",
+      "time": "07:38 PM",
+      "inspector": "A  A"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1181820",
+      "date": "10/28/2026",
+      "time": "07:38 PM",
+      "inspector": "A  A"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1183464",
+      "date": "11/03/2026",
+      "time": "12:46 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1186785",
+      "date": "11/03/2026",
+      "time": "01:46 PM",
+      "inspector": "Eric Cabana"
     }
   ],
   "errors": [
@@ -420,9 +460,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 11,
-    "unique_inspection_count": 51,
-    "page_content_length": 736942,
-    "extraction_duration_seconds": 39.97
+    "total_pages": 12,
+    "unique_inspection_count": 56,
+    "page_content_length": 769945,
+    "extraction_duration_seconds": 43.44
   }
 }

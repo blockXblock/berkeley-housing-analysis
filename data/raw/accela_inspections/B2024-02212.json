@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-02212",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00FWA&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T14:18:15.643924",
+  "extraction_timestamp": "2026-12-02T20:11:31.161386",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -354,6 +354,38 @@
       "date": "08/03/2026",
       "time": "02:53 PM",
       "inspector": "Jesica Rodriguez"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1183223",
+      "date": "10/28/2026",
+      "time": "10:18 AM",
+      "inspector": "Jesica Rodriguez"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1183224",
+      "date": "11/02/2026",
+      "time": "03:25 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1186743",
+      "date": "11/05/2026",
+      "time": "03:20 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1196821",
+      "date": "11/25/2026",
+      "time": "08:21 AM",
+      "inspector": "Jesica Rodriguez"
     }
   ],
   "errors": [
@@ -363,9 +395,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 9,
-    "unique_inspection_count": 44,
-    "page_content_length": 726907,
-    "extraction_duration_seconds": 40.26
+    "total_pages": 10,
+    "unique_inspection_count": 48,
+    "page_content_length": 746103,
+    "extraction_duration_seconds": 40.47
   }
 }

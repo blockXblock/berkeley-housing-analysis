@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-05122",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00Q41&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-09-23T05:24:48.767266",
+  "extraction_timestamp": "2026-12-02T19:10:57.966963",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -115,6 +115,54 @@
       "date": "09/18/2026",
       "time": "09:23 AM",
       "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1160 Exterior Lath",
+      "inspection_id": "1179081",
+      "date": "10/22/2026",
+      "time": "07:41 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1179939",
+      "date": "10/26/2026",
+      "time": "01:56 PM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1100 Exterior Shear Wall",
+      "inspection_id": "1185906",
+      "date": "11/02/2026",
+      "time": "10:43 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1186221",
+      "date": "11/02/2026",
+      "time": "10:43 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Mechanical 3020 Mechanical Rough",
+      "inspection_id": "1184219",
+      "date": "11/02/2026",
+      "time": "10:43 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1186868",
+      "date": "11/04/2026",
+      "time": "10:01 AM",
+      "inspector": "J"
     }
   ],
   "errors": [
@@ -124,9 +172,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 3,
-    "unique_inspection_count": 14,
-    "page_content_length": 556101,
-    "extraction_duration_seconds": 32.83
+    "total_pages": 4,
+    "unique_inspection_count": 20,
+    "page_content_length": 596597,
+    "extraction_duration_seconds": 36.37
   }
 }

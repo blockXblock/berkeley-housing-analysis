@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-00495",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=005I2&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:43:26.549098",
+  "extraction_timestamp": "2026-12-02T19:14:47.766430",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -139,6 +139,70 @@
       "date": "09/23/2026",
       "time": "11:37 AM",
       "inspector": "E"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Mechanical 3030 Fire/Smoker Damper",
+      "inspection_id": "1180862",
+      "date": "10/26/2026",
+      "time": "11:39 AM",
+      "inspector": "A  A"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1181182",
+      "date": "10/26/2026",
+      "time": "11:40 AM",
+      "inspector": "A  A"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1181704",
+      "date": "10/28/2026",
+      "time": "02:46 PM",
+      "inspector": "Aviran  Tamam"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Mechanical 3030 Fire/Smoker Damper",
+      "inspection_id": "1181581",
+      "date": "10/28/2026",
+      "time": "02:46 PM",
+      "inspector": "Aviran  Tamam"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Mechanical 3030 Fire/Smoker Damper",
+      "inspection_id": "1187635",
+      "date": "11/09/2026",
+      "time": "11:50 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Mechanical 3020 Mechanical Rough",
+      "inspection_id": "1190500",
+      "date": "11/09/2026",
+      "time": "09:24 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1190540",
+      "date": "11/09/2026",
+      "time": "09:24 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1187636",
+      "date": "11/09/2026",
+      "time": "07:46 AM",
+      "inspector": "Yvette Madrid"
     }
   ],
   "errors": [
@@ -148,9 +212,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 4,
-    "unique_inspection_count": 17,
-    "page_content_length": 613078,
-    "extraction_duration_seconds": 35.09
+    "total_pages": 5,
+    "unique_inspection_count": 25,
+    "page_content_length": 709503,
+    "extraction_duration_seconds": 38.29
   }
 }

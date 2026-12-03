@@ -191,6 +191,8 @@ if _LIVE.exists() and DB_PATH.resolve() != _LIVE.resolve():
     # rebuild - live is EXACTLY the events from that source and live holds none of them -- provenance, not a count.
     ADDITIONS_DECLARED = {
         "attachment_listed": ["data/raw/accela_attachments/attachments_2026-10-03.jsonl"],   # harvest (John 2026-10-03)
+        # Accela issuance for permits the CPRA report has none for (load_building_issuance; John 2026-12-02: "Use Accela dates")
+        "permit_issued": ["data/raw/accela_capdetail/building_issuance_2026-12-02.jsonl"],
     }
     by_r = dict(con.execute("SELECT event_type_code, COUNT(*) FROM events GROUP BY 1"))
     by_l = dict(live.execute("SELECT event_type_code, COUNT(*) FROM events GROUP BY 1"))
@@ -210,7 +212,8 @@ if _LIVE.exists() and DB_PATH.resolve() != _LIVE.resolve():
     # live file is missing from the rebuild; the delta is then exactly the re-harvested and newly harvested files.
     REFRESHES_DECLARED = {
         "inspection": "data/raw/accela_inspections/ re-harvested 2026-10-20 (refresh_inspections.py) + 6 finaled "
-                      "permits 2026-10-31 (John 2026-10-31: 'yes')",
+                      "permits 2026-10-31 (John 2026-10-31: 'yes') + re-harvested 2026-12-02 (refresh_inspections.py; "
+                      "John 2026-12-02: 'run the harvest and rebuild in scratch')",
     }
     def _per_file(db, t):
         return {loc: (ck, n) for loc, ck, n in db.execute(

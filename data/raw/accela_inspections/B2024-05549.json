@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-05549",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00RJX&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-09-23T08:06:41.614484",
+  "extraction_timestamp": "2026-12-02T19:12:46.167390",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -115,6 +115,46 @@
       "date": "07/30/2026",
       "time": "07:34 AM",
       "inspector": "FM"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Public Works 6100 Public Works Final Inspection",
+      "inspection_id": "1164742",
+      "date": "09/25/2026",
+      "time": "02:42 PM",
+      "inspector": "Steve Rixford"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1162019",
+      "date": "09/25/2026",
+      "time": "02:54 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1164906",
+      "date": "09/25/2026",
+      "time": "02:54 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1164863",
+      "date": "09/25/2026",
+      "time": "02:54 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1164661",
+      "date": "09/25/2026",
+      "time": "02:54 PM",
+      "inspector": "SR"
     }
   ],
   "errors": [
@@ -124,9 +164,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 3,
-    "unique_inspection_count": 14,
-    "page_content_length": 595221,
-    "extraction_duration_seconds": 35.0
+    "total_pages": 4,
+    "unique_inspection_count": 19,
+    "page_content_length": 589063,
+    "extraction_duration_seconds": 34.32
   }
 }

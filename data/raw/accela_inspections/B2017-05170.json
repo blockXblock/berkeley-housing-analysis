@@ -1,7 +1,7 @@
 {
   "permit_number": "B2017-05170",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB17&capID2=00000&capID3=00IW3&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T14:41:09.512716",
+  "extraction_timestamp": "2026-12-02T18:30:10.686283",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -1040,6 +1040,30 @@
       "date": "10/16/2026",
       "time": "11:50 AM",
       "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1090 Interior Shear Wall",
+      "inspection_id": "1184420",
+      "date": "10/29/2026",
+      "time": "09:46 AM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1181866",
+      "date": "10/29/2026",
+      "time": "09:46 AM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1198420",
+      "date": "12/01/2026",
+      "time": "03:52 PM",
+      "inspector": "J"
     }
   ],
   "errors": [
@@ -1049,9 +1073,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 26,
-    "unique_inspection_count": 130,
-    "page_content_length": 1127443,
-    "extraction_duration_seconds": 61.07
+    "total_pages": 27,
+    "unique_inspection_count": 133,
+    "page_content_length": 1142277,
+    "extraction_duration_seconds": 61.7
   }
 }

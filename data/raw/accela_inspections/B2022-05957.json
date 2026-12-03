@@ -1,7 +1,7 @@
 {
   "permit_number": "B2022-05957",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB22&capID2=00000&capID3=00OAI&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T13:59:00.243637",
+  "extraction_timestamp": "2026-12-02T18:15:11.571922",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -379,6 +379,38 @@
       "date": "10/20/2026",
       "time": "08:02 AM",
       "inspector": "FM"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1185823",
+      "date": "11/04/2026",
+      "time": "02:51 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1185822",
+      "date": "11/04/2026",
+      "time": "02:52 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1185821",
+      "date": "11/04/2026",
+      "time": "02:53 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1191260",
+      "date": "11/10/2026",
+      "time": "08:44 AM",
+      "inspector": "FM"
     }
   ],
   "errors": [
@@ -388,9 +420,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 10,
-    "unique_inspection_count": 47,
-    "page_content_length": 896397,
-    "extraction_duration_seconds": 43.47
+    "total_pages": 11,
+    "unique_inspection_count": 51,
+    "page_content_length": 928848,
+    "extraction_duration_seconds": 41.98
   }
 }

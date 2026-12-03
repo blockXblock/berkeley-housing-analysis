@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-04830",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00PIV&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:31:17.629819",
+  "extraction_timestamp": "2026-12-02T19:31:10.823808",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -27,6 +27,46 @@
       "date": "09/24/2026",
       "time": "09:55 AM",
       "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4010 Underground/Underfloor",
+      "inspection_id": "1186063",
+      "date": "11/04/2026",
+      "time": "02:28 PM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1040 Slab/Concrete floor",
+      "inspection_id": "1194059",
+      "date": "11/19/2026",
+      "time": "10:45 AM",
+      "inspector": "David Libby"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1030 Anchor Bolt and Hold Down",
+      "inspection_id": "1194060",
+      "date": "11/19/2026",
+      "time": "10:45 AM",
+      "inspector": "David Libby"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1030 Anchor Bolt and Hold Down",
+      "inspection_id": "1196140",
+      "date": "11/23/2026",
+      "time": "11:42 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1040 Slab/Concrete floor",
+      "inspection_id": "1196139",
+      "date": "11/23/2026",
+      "time": "11:45 AM",
+      "inspector": "Yvette Madrid"
     }
   ],
   "errors": [
@@ -36,9 +76,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 1,
-    "unique_inspection_count": 3,
-    "page_content_length": 568921,
-    "extraction_duration_seconds": 34.63
+    "total_pages": 2,
+    "unique_inspection_count": 8,
+    "page_content_length": 601017,
+    "extraction_duration_seconds": 32.54
   }
 }

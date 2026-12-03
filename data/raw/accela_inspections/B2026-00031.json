@@ -1,7 +1,7 @@
 {
   "permit_number": "B2026-00031",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB26&capID2=00000&capID3=000IO&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T14:29:36.530148",
+  "extraction_timestamp": "2026-12-02T18:27:32.180760",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -123,6 +123,70 @@
       "date": "08/13/2026",
       "time": "11:31 AM",
       "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1184221",
+      "date": "11/02/2026",
+      "time": "10:35 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1184222",
+      "date": "11/02/2026",
+      "time": "10:37 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Plumbing 4020 Plumbing Rough",
+      "inspection_id": "1187631",
+      "date": "11/06/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1187630",
+      "date": "11/06/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1187629",
+      "date": "11/06/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4020 Plumbing Rough",
+      "inspection_id": "1190150",
+      "date": "11/12/2026",
+      "time": "09:29 AM",
+      "inspector": "Darrell Chappell"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4020 Plumbing Rough",
+      "inspection_id": "1192640",
+      "date": "11/17/2026",
+      "time": "11:22 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1194659",
+      "date": "11/17/2026",
+      "time": "11:27 AM",
+      "inspector": "Anthony Vergara"
     }
   ],
   "errors": [
@@ -132,9 +196,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 3,
-    "unique_inspection_count": 15,
-    "page_content_length": 600925,
-    "extraction_duration_seconds": 36.54
+    "total_pages": 5,
+    "unique_inspection_count": 23,
+    "page_content_length": 642739,
+    "extraction_duration_seconds": 36.73
   }
 }

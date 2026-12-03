@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-01487",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00E8O&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:57:40.848948",
+  "extraction_timestamp": "2026-12-02T19:19:23.822871",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -219,6 +219,38 @@
       "date": "09/14/2026",
       "time": "12:02 PM",
       "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1196863",
+      "date": "11/24/2026",
+      "time": "07:53 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1196864",
+      "date": "11/24/2026",
+      "time": "07:55 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1196865",
+      "date": "11/24/2026",
+      "time": "07:56 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1196862",
+      "date": "11/24/2026",
+      "time": "03:49 PM",
+      "inspector": "Yvette Madrid"
     }
   ],
   "errors": [
@@ -228,9 +260,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 6,
-    "unique_inspection_count": 27,
-    "page_content_length": 566617,
-    "extraction_duration_seconds": 36.95
+    "total_pages": 7,
+    "unique_inspection_count": 31,
+    "page_content_length": 592746,
+    "extraction_duration_seconds": 38.37
   }
 }

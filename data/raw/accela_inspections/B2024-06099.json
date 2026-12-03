@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-06099",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00UTZ&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:40:41.828216",
+  "extraction_timestamp": "2026-12-02T19:13:44.447182",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -266,6 +266,54 @@
       "date": "10/15/2026",
       "time": "11:08 AM",
       "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1187820",
+      "date": "11/04/2026",
+      "time": "12:00 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1187859",
+      "date": "11/04/2026",
+      "time": "12:00 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1187899",
+      "date": "11/04/2026",
+      "time": "12:00 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1185878",
+      "date": "11/04/2026",
+      "time": "10:42 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1192740",
+      "date": "11/17/2026",
+      "time": "12:00 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1196781",
+      "date": "11/24/2026",
+      "time": "10:49 PM",
+      "inspector": "FR"
     }
   ],
   "errors": [
@@ -275,9 +323,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 7,
-    "unique_inspection_count": 33,
-    "page_content_length": 683214,
-    "extraction_duration_seconds": 37.21
+    "total_pages": 8,
+    "unique_inspection_count": 39,
+    "page_content_length": 722704,
+    "extraction_duration_seconds": 40.19
   }
 }

@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-01728",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00F6G&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:03:55.095380",
+  "extraction_timestamp": "2026-12-02T19:21:53.983312",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -259,6 +259,62 @@
       "date": "08/13/2026",
       "time": "10:30 AM",
       "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1178866",
+      "date": "10/22/2026",
+      "time": "01:30 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1178863",
+      "date": "10/22/2026",
+      "time": "01:35 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1178865",
+      "date": "10/22/2026",
+      "time": "01:35 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1178864",
+      "date": "10/22/2026",
+      "time": "01:35 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1193659",
+      "date": "11/13/2026",
+      "time": "02:08 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1193185",
+      "date": "11/13/2026",
+      "time": "02:08 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1193179",
+      "date": "11/17/2026",
+      "time": "02:34 PM",
+      "inspector": "SR"
     }
   ],
   "errors": [
@@ -268,9 +324,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 7,
-    "unique_inspection_count": 32,
-    "page_content_length": 747704,
-    "extraction_duration_seconds": 38.09
+    "total_pages": 8,
+    "unique_inspection_count": 39,
+    "page_content_length": 704659,
+    "extraction_duration_seconds": 38.41
   }
 }

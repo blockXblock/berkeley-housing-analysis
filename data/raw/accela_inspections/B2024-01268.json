@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-01268",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00BCL&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T13:50:18.795275",
+  "extraction_timestamp": "2026-12-02T20:03:50.856098",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -339,6 +339,110 @@
       "date": "10/16/2026",
       "time": "07:33 AM",
       "inspector": "Steve Rixford"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1176579",
+      "date": "10/22/2026",
+      "time": "02:31 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4010 Underground/Underfloor",
+      "inspection_id": "1179139",
+      "date": "10/29/2026",
+      "time": "08:23 AM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1181908",
+      "date": "10/28/2026",
+      "time": "03:25 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1181861",
+      "date": "11/02/2026",
+      "time": "04:09 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4010 Underground/Underfloor",
+      "inspection_id": "1184621",
+      "date": "11/03/2026",
+      "time": "03:46 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1185065",
+      "date": "11/03/2026",
+      "time": "03:51 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1190180",
+      "date": "11/12/2026",
+      "time": "03:50 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1190019",
+      "date": "11/10/2026",
+      "time": "08:22 AM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1193701",
+      "date": "11/18/2026",
+      "time": "02:43 PM",
+      "inspector": "Freddie Mares"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1194583",
+      "date": "11/19/2026",
+      "time": "04:16 PM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4010 Underground/Underfloor",
+      "inspection_id": "1190179",
+      "date": "11/10/2026",
+      "time": "08:23 AM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1194584",
+      "date": "11/23/2026",
+      "time": "08:24 AM",
+      "inspector": "FM"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Building 1020 Foundation Prior to pour",
+      "inspection_id": "1194585",
+      "date": "11/24/2026",
+      "time": "08:25 AM",
+      "inspector": "Freddie Mares"
     }
   ],
   "errors": [
@@ -348,9 +452,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 9,
-    "unique_inspection_count": 42,
-    "page_content_length": 899046,
-    "extraction_duration_seconds": 42.17
+    "total_pages": 11,
+    "unique_inspection_count": 55,
+    "page_content_length": 1012164,
+    "extraction_duration_seconds": 42.56
   }
 }

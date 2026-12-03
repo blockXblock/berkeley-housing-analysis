@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-02289",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00HF3&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:13:30.344901",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00HF3&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:24:59.566243",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -243,6 +243,30 @@
       "date": "09/14/2026",
       "time": "11:48 AM",
       "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4040 Water Service",
+      "inspection_id": "1183746",
+      "date": "10/30/2026",
+      "time": "10:18 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4010 Underground/Underfloor",
+      "inspection_id": "1183745",
+      "date": "10/30/2026",
+      "time": "10:18 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4050 Gas Test",
+      "inspection_id": "1183744",
+      "date": "10/30/2026",
+      "time": "10:18 AM",
+      "inspector": "E"
     }
   ],
   "errors": [
@@ -252,9 +276,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 6,
-    "unique_inspection_count": 30,
-    "page_content_length": 621769,
-    "extraction_duration_seconds": 36.78
+    "total_pages": 7,
+    "unique_inspection_count": 33,
+    "page_content_length": 635293,
+    "extraction_duration_seconds": 37.21
   }
 }

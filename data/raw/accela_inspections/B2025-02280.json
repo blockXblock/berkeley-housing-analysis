@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-02280",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00HEG&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:11:02.236146",
+  "extraction_timestamp": "2026-12-02T19:24:16.745528",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -11,6 +11,46 @@
       "date": "06/26/2026",
       "time": "03:20 PM",
       "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1030 Anchor Bolt and Hold Down",
+      "inspection_id": "1187663",
+      "date": "11/09/2026",
+      "time": "07:12 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1189622",
+      "date": "11/10/2026",
+      "time": "11:19 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1090 Interior Shear Wall",
+      "inspection_id": "1199699",
+      "date": "12/02/2026",
+      "time": "12:30 PM",
+      "inspector": "E"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1090 Interior Shear Wall",
+      "inspection_id": "1199659",
+      "date": "12/02/2026",
+      "time": "12:30 PM",
+      "inspector": "E"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1202539",
+      "date": "12/02/2026",
+      "time": "12:30 PM",
+      "inspector": "E"
     }
   ],
   "errors": [
@@ -20,9 +60,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 1,
-    "unique_inspection_count": 1,
-    "page_content_length": 499973,
-    "extraction_duration_seconds": 34.18
+    "total_pages": 2,
+    "unique_inspection_count": 6,
+    "page_content_length": 534071,
+    "extraction_duration_seconds": 35.09
   }
 }

@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-06000",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00TU9&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:39:41.274969",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00TU9&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:12:45.252381",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -283,6 +283,14 @@
       "date": "05/11/2026",
       "time": "03:53 PM",
       "inspector": "FR"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1198908",
+      "date": "11/25/2026",
+      "time": "09:14 AM",
+      "inspector": "EZRA GASKIN"
     }
   ],
   "errors": [
@@ -292,9 +300,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 7,
-    "unique_inspection_count": 35,
-    "page_content_length": 737989,
-    "extraction_duration_seconds": 38.46
+    "total_pages": 8,
+    "unique_inspection_count": 36,
+    "page_content_length": 836912,
+    "extraction_duration_seconds": 42.66
   }
 }

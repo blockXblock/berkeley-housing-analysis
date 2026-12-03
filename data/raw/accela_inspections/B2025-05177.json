@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-05177",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00QAP&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:33:35.946240",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00QAP&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:31:52.627618",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -139,6 +139,38 @@
       "date": "08/05/2026",
       "time": "11:26 AM",
       "inspector": "Lorenzo Aguilar"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1197468",
+      "date": "12/01/2026",
+      "time": "07:15 AM",
+      "inspector": "monty janatpour"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1197471",
+      "date": "12/01/2026",
+      "time": "07:16 AM",
+      "inspector": "monty janatpour"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1197470",
+      "date": "12/01/2026",
+      "time": "07:16 AM",
+      "inspector": "monty janatpour"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1197703",
+      "date": "12/01/2026",
+      "time": "07:17 AM",
+      "inspector": "monty janatpour"
     }
   ],
   "errors": [
@@ -148,9 +180,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 4,
-    "unique_inspection_count": 17,
-    "page_content_length": 662970,
-    "extraction_duration_seconds": 35.09
+    "total_pages": 5,
+    "unique_inspection_count": 21,
+    "page_content_length": 784429,
+    "extraction_duration_seconds": 38.41
   }
 }

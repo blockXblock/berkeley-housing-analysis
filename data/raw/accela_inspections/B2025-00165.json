@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-00165",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00219&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:42:26.074677",
+  "extraction_timestamp": "2026-12-02T19:13:49.995374",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -171,6 +171,30 @@
       "date": "09/11/2026",
       "time": "03:01 PM",
       "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Mechanical 3020 Mechanical Rough",
+      "inspection_id": "1180860",
+      "date": "10/23/2026",
+      "time": "11:37 AM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1179542",
+      "date": "10/23/2026",
+      "time": "11:37 AM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1181339",
+      "date": "10/23/2026",
+      "time": "11:37 AM",
+      "inspector": "SR"
     }
   ],
   "errors": [
@@ -181,8 +205,8 @@
     "page_title": "City of Berkeley",
     "requires_auth": false,
     "total_pages": 5,
-    "unique_inspection_count": 21,
-    "page_content_length": 613545,
-    "extraction_duration_seconds": 35.26
+    "unique_inspection_count": 24,
+    "page_content_length": 687537,
+    "extraction_duration_seconds": 35.8
   }
 }

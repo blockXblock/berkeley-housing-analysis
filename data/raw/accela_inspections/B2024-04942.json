@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-04942",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00PMC&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:33:53.211029",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00PMC&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:04:34.257181",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -251,6 +251,70 @@
       "date": "08/20/2026",
       "time": "09:23 AM",
       "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1184460",
+      "date": "11/02/2026",
+      "time": "11:54 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1184461",
+      "date": "11/02/2026",
+      "time": "11:54 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1184462",
+      "date": "11/02/2026",
+      "time": "11:54 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1184459",
+      "date": "11/02/2026",
+      "time": "11:57 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1190544",
+      "date": "11/12/2026",
+      "time": "07:07 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1190545",
+      "date": "11/12/2026",
+      "time": "07:07 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1190546",
+      "date": "11/12/2026",
+      "time": "07:08 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1190547",
+      "date": "11/12/2026",
+      "time": "07:08 AM",
+      "inspector": "FR"
     }
   ],
   "errors": [
@@ -260,9 +324,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 7,
-    "unique_inspection_count": 31,
-    "page_content_length": 582640,
-    "extraction_duration_seconds": 37.48
+    "total_pages": 8,
+    "unique_inspection_count": 39,
+    "page_content_length": 642908,
+    "extraction_duration_seconds": 39.19
   }
 }

@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-03285",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00KZZ&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:22:24.445354",
+  "extraction_timestamp": "2026-12-02T19:28:11.053096",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -211,6 +211,46 @@
       "date": "10/19/2026",
       "time": "09:59 AM",
       "inspector": "E"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1179591",
+      "date": "10/23/2026",
+      "time": "10:05 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1179590",
+      "date": "10/23/2026",
+      "time": "10:05 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1179589",
+      "date": "10/23/2026",
+      "time": "10:06 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1179588",
+      "date": "10/23/2026",
+      "time": "10:08 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1187624",
+      "date": "11/06/2026",
+      "time": "07:36 AM",
+      "inspector": "Anthony Vergara"
     }
   ],
   "errors": [
@@ -220,9 +260,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 6,
-    "unique_inspection_count": 26,
-    "page_content_length": 599555,
-    "extraction_duration_seconds": 36.91
+    "total_pages": 7,
+    "unique_inspection_count": 31,
+    "page_content_length": 630624,
+    "extraction_duration_seconds": 38.66
   }
 }

@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-03433",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00LFM&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:24:04.093824",
+  "extraction_timestamp": "2026-12-02T19:28:44.575983",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -163,6 +163,14 @@
       "date": "10/15/2026",
       "time": "02:16 PM",
       "inspector": "FR"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4010 Underground/Underfloor",
+      "inspection_id": "1184226",
+      "date": "11/02/2026",
+      "time": "09:55 AM",
+      "inspector": "Anthony Vergara"
     }
   ],
   "errors": [
@@ -172,9 +180,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 4,
-    "unique_inspection_count": 20,
-    "page_content_length": 602938,
-    "extraction_duration_seconds": 35.31
+    "total_pages": 5,
+    "unique_inspection_count": 21,
+    "page_content_length": 599986,
+    "extraction_duration_seconds": 36.16
   }
 }

@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-00168",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=0021P&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T14:01:08.700402",
+  "extraction_timestamp": "2026-12-02T18:15:12.290152",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -979,6 +979,46 @@
       "date": "10/15/2026",
       "time": "02:19 PM",
       "inspector": "FR"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1040 Slab/Concrete floor",
+      "inspection_id": "1181100",
+      "date": "10/27/2026",
+      "time": "07:18 AM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Mechanical 3020 Mechanical Rough",
+      "inspection_id": "1184983",
+      "date": "11/03/2026",
+      "time": "06:34 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1220 Site Drainage",
+      "inspection_id": "1185881",
+      "date": "11/04/2026",
+      "time": "03:48 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1193508",
+      "date": "11/17/2026",
+      "time": "12:40 PM",
+      "inspector": "FR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1160 Exterior Lath",
+      "inspection_id": "1195061",
+      "date": "11/20/2026",
+      "time": "03:52 PM",
+      "inspector": "FR"
     }
   ],
   "errors": [
@@ -988,9 +1028,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 25,
-    "unique_inspection_count": 122,
-    "page_content_length": 1147558,
-    "extraction_duration_seconds": 58.31
+    "total_pages": 26,
+    "unique_inspection_count": 127,
+    "page_content_length": 1258762,
+    "extraction_duration_seconds": 62.06
   }
 }

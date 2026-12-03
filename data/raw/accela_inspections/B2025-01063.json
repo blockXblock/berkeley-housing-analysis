@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-01063",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00BWW&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:51:16.641170",
+  "extraction_timestamp": "2026-12-02T19:11:32.067691",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -253,6 +253,46 @@
       "inspection_id": "1155501",
       "date": "09/09/2026",
       "time": "11:40 AM"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1182939",
+      "date": "10/27/2026",
+      "time": "02:51 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1182702",
+      "date": "10/27/2026",
+      "time": "02:51 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1182664",
+      "date": "10/27/2026",
+      "time": "02:51 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1180662",
+      "date": "10/27/2026",
+      "time": "02:54 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Building 1004 Setbacks/Survey",
+      "inspection_id": "1182637",
+      "date": "10/27/2026",
+      "time": "03:18 PM",
+      "inspector": "Steve Rixford"
     }
   ],
   "errors": [
@@ -262,9 +302,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 7,
-    "unique_inspection_count": 32,
-    "page_content_length": 631172,
-    "extraction_duration_seconds": 37.24
+    "total_pages": 8,
+    "unique_inspection_count": 37,
+    "page_content_length": 659190,
+    "extraction_duration_seconds": 41.16
   }
 }

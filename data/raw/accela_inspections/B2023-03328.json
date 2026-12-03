@@ -1,7 +1,7 @@
 {
   "permit_number": "B2023-03328",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB23&capID2=00000&capID3=00HU6&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T15:56:21.759051",
+  "extraction_timestamp": "2026-12-02T18:57:00.534993",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -99,6 +99,14 @@
       "date": "08/11/2026",
       "time": "09:44 AM",
       "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1190 Wet Wall Tile Backing",
+      "inspection_id": "1188625",
+      "date": "11/09/2026",
+      "time": "12:00 AM",
+      "inspector": "SR"
     }
   ],
   "errors": [
@@ -109,8 +117,8 @@
     "page_title": "City of Berkeley",
     "requires_auth": false,
     "total_pages": 3,
-    "unique_inspection_count": 12,
-    "page_content_length": 483083,
-    "extraction_duration_seconds": 33.39
+    "unique_inspection_count": 13,
+    "page_content_length": 539117,
+    "extraction_duration_seconds": 34.32
   }
 }

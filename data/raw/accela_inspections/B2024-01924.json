@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-01924",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00EWF&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T13:21:32.003217",
+  "extraction_timestamp": "2026-12-02T19:40:57.505738",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -4395,6 +4395,454 @@
       "date": "10/19/2026",
       "time": "11:26 AM",
       "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1177260",
+      "date": "10/21/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1177262",
+      "date": "10/21/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1177459",
+      "date": "10/23/2026",
+      "time": "06:59 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1182101",
+      "date": "10/26/2026",
+      "time": "08:29 AM",
+      "inspector": "Logan Chun"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1179702",
+      "date": "10/27/2026",
+      "time": "01:49 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4020 Plumbing Rough",
+      "inspection_id": "1182634",
+      "date": "10/27/2026",
+      "time": "03:34 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1182635",
+      "date": "10/27/2026",
+      "time": "03:35 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1182900",
+      "date": "10/27/2026",
+      "time": "03:36 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1110 Exterior Sheating",
+      "inspection_id": "1183583",
+      "date": "10/28/2026",
+      "time": "11:30 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1181700",
+      "date": "10/28/2026",
+      "time": "11:34 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1184300",
+      "date": "10/29/2026",
+      "time": "09:37 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1110 Exterior Sheating",
+      "inspection_id": "1182821",
+      "date": "10/29/2026",
+      "time": "09:37 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1182631",
+      "date": "10/29/2026",
+      "time": "09:17 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1185499",
+      "date": "10/30/2026",
+      "time": "10:43 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1182632",
+      "date": "10/30/2026",
+      "time": "10:43 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1182633",
+      "date": "10/30/2026",
+      "time": "10:43 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1183981",
+      "date": "11/02/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1110 Exterior Sheating",
+      "inspection_id": "1183982",
+      "date": "11/02/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1179703",
+      "date": "11/02/2026",
+      "time": "03:14 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1183979",
+      "date": "11/03/2026",
+      "time": "11:42 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1183980",
+      "date": "11/03/2026",
+      "time": "11:42 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Mechanical 3020 Mechanical Rough",
+      "inspection_id": "1183984",
+      "date": "11/03/2026",
+      "time": "11:42 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1183983",
+      "date": "11/04/2026",
+      "time": "04:16 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1110 Exterior Sheating",
+      "inspection_id": "1187225",
+      "date": "11/05/2026",
+      "time": "04:05 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1187223",
+      "date": "11/05/2026",
+      "time": "04:05 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1187224",
+      "date": "11/05/2026",
+      "time": "04:10 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4020 Plumbing Rough",
+      "inspection_id": "1187226",
+      "date": "11/06/2026",
+      "time": "04:01 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1110 Exterior Sheating",
+      "inspection_id": "1189059",
+      "date": "11/09/2026",
+      "time": "09:06 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1150 Framing",
+      "inspection_id": "1189060",
+      "date": "11/09/2026",
+      "time": "09:07 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1190020",
+      "date": "11/09/2026",
+      "time": "09:07 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1189061",
+      "date": "11/09/2026",
+      "time": "09:28 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1190023",
+      "date": "11/12/2026",
+      "time": "09:35 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2010 UFER",
+      "inspection_id": "1190024",
+      "date": "11/12/2026",
+      "time": "09:37 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1190579",
+      "date": "11/13/2026",
+      "time": "07:36 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1192539",
+      "date": "11/17/2026",
+      "time": "09:16 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1192541",
+      "date": "11/17/2026",
+      "time": "09:50 AM",
+      "inspector": "E"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1193113",
+      "date": "11/18/2026",
+      "time": "03:41 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1196901",
+      "date": "11/20/2026",
+      "time": "12:38 PM",
+      "inspector": "Logan Chun"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2020 Underground / Under Floor",
+      "inspection_id": "1194821",
+      "date": "11/20/2026",
+      "time": "03:43 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1075 Underfloor Framing",
+      "inspection_id": "1196714",
+      "date": "11/20/2026",
+      "time": "03:46 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1195461",
+      "date": "11/20/2026",
+      "time": "03:46 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2010 UFER",
+      "inspection_id": "1196344",
+      "date": "11/20/2026",
+      "time": "03:43 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2020 Underground / Under Floor",
+      "inspection_id": "1196583",
+      "date": "11/20/2026",
+      "time": "03:43 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4020 Plumbing Rough",
+      "inspection_id": "1198499",
+      "date": "11/24/2026",
+      "time": "10:29 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1196903",
+      "date": "11/24/2026",
+      "time": "10:29 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1196900",
+      "date": "11/24/2026",
+      "time": "10:29 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1198911",
+      "date": "11/25/2026",
+      "time": "09:26 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4020 Plumbing Rough",
+      "inspection_id": "1199220",
+      "date": "11/25/2026",
+      "time": "09:26 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1170 Insulation",
+      "inspection_id": "1196902",
+      "date": "11/25/2026",
+      "time": "09:27 AM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1196904",
+      "date": "11/30/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1196905",
+      "date": "11/30/2026",
+      "time": "12:00 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1198659",
+      "date": "12/01/2026",
+      "time": "03:55 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1201700",
+      "date": "12/01/2026",
+      "time": "03:57 PM",
+      "inspector": "J"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1202460",
+      "date": "12/02/2026",
+      "time": "03:15 PM",
+      "inspector": "Logan Chun"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1198661",
+      "date": "12/02/2026",
+      "time": "03:16 PM",
+      "inspector": "Logan Chun"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1198660",
+      "date": "12/02/2026",
+      "time": "03:33 PM",
+      "inspector": "J"
     }
   ],
   "errors": [
@@ -4404,9 +4852,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 110,
-    "unique_inspection_count": 549,
-    "page_content_length": 3625194,
-    "extraction_duration_seconds": 432.29
+    "total_pages": 121,
+    "unique_inspection_count": 605,
+    "page_content_length": 3929279,
+    "extraction_duration_seconds": 258.28
   }
 }

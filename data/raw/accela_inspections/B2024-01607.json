@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-01607",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00DK2&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:13:20.306986",
+  "extraction_timestamp": "2026-12-02T18:57:42.219658",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -202,6 +202,14 @@
       "date": "08/05/2026",
       "time": "11:06 AM",
       "inspector": "Lorenzo Aguilar"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2050 Electrical Rough",
+      "inspection_id": "1185819",
+      "date": "11/03/2026",
+      "time": "02:38 PM",
+      "inspector": "FM"
     }
   ],
   "errors": [
@@ -211,9 +219,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 5,
-    "unique_inspection_count": 25,
-    "page_content_length": 603243,
-    "extraction_duration_seconds": 35.19
+    "total_pages": 6,
+    "unique_inspection_count": 26,
+    "page_content_length": 600505,
+    "extraction_duration_seconds": 37.65
   }
 }

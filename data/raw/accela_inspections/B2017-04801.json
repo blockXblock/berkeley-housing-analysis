@@ -1,7 +1,7 @@
 {
   "permit_number": "B2017-04801",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB17&capID2=00000&capID3=00I8Q&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T14:39:12.406098",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB17&capID2=00000&capID3=00I8Q&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T18:30:56.658258",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -283,6 +283,22 @@
       "date": "10/16/2026",
       "time": "11:13 AM",
       "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1177781",
+      "date": "10/22/2026",
+      "time": "10:31 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1197779",
+      "date": "11/30/2026",
+      "time": "11:03 AM",
+      "inspector": "J"
     }
   ],
   "errors": [
@@ -292,9 +308,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 7,
-    "unique_inspection_count": 35,
-    "page_content_length": 650902,
-    "extraction_duration_seconds": 38.51
+    "total_pages": 8,
+    "unique_inspection_count": 37,
+    "page_content_length": 653385,
+    "extraction_duration_seconds": 37.29
   }
 }

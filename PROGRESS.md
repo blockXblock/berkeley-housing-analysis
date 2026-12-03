@@ -5,6 +5,44 @@
 
 ---
 
+## 2026-12-03 — SWAPPED: live v4 = c92ccaf6 (Accela issuance + inspection refresh); site regenerated (dev `08fa2c91`)
+- John ran the swap (my snapshot cp was denied by permissions, as on 10-31). Snapshot
+  `databases/keep_snapshot_2026-12-03_pre-accela-refresh.db` (b93c51c1). Live: sha **c92ccaf6157f72a0**, r--r--r--,
+  integrity ok; completed 922, under_construction 204, entitled 167, in_review 143, stale 62.
+- Regenerated (playbook C: export_explorer_data_v4 -> promote; site_numbers, pipeline_animation, gen_pipeline_state_page
+  --accept-anchor-drift (same 29/27, 6/8 as 10-31), gen_players_page, site_nav, gen_datasette_dbs, export_game_data +
+  pencil parity PASS, tours sync_status_from_v4 + restyle_by_status + docs/geometry.kml) and committed `08fa2c91`.
+  Home page: not yet built 11,291 -> **11,318**; built since 2018 4,613. deploy_gate.py: all checks passed.
+- **John:** deploy (push main) and `cd datasette-deploy && flyctl deploy`.
+- Permit expiration rules read (for the 61 Closed Expired decision): BMC 19.28.020 §105.5.1 -- a building permit is
+  invalid if work isn't commenced within 12 months or no approved inspection for 12 months; extensions of <=180 days,
+  unlimited; same rule for electrical/mechanical/plumbing/sign (Form #108). BMC 23.404.060.C -- a zoning permit MAY be
+  declared lapsed by the Zoning Officer after 1 year unexercised (14 days' notice; not if a BP was applied for); it never
+  lapses on its own, so "entitled" persists until a lapse declaration (v4 has no source for those). 64 entitled
+  projects / 461u were approved before 2020. Planning sweep 2026-11-25..28 retried: 0 rows twice (Thanksgiving; likely real).
+
+## 2026-12-02 — Accela refresh + Accela issuance dates; chain rebuilt in scratch (swapped 12-03, above)
+- **John: "Use Accela dates."** New declared build input: Accela CapDetail issuance for permits issued after the last
+  CPRA production (2026-07-07) and absent from every CPRA file. `stage_methods.load_building_issuance` (JN-C) reads
+  `data/raw/accela_capdetail/building_issuance_2026-12-02.jsonl` (133 unissued housing BPs harvested; 37 issued; page
+  sha256s in `pages_manifest_2026-12-02_issuance.csv`) and emits `permit_issued` only where CPRA has none (rejections
+  conserved). Readings of those permits: `data/derived/permit_effect_evidence_2026-12-02_accela.json` (36, Sonnet, HCD
+  definitions), a declared SUPPLEMENT in `housing_rules/permit_effect.py` (adds only; clash asserts; hash unchanged
+  with no supplement). JN-F ADDITIONS_DECLARED carries the new locator. "Closed Expired" (61 masters) NOT applied —
+  John's call.
+- **Inspections re-harvested:** 75 replaced + 23 new files installed (backups in
+  `scratch/2026-12-02_refresh/inspections_replaced_backup/`); B2023-02332 kept old (re-scrape lost 323 rows).
+- **Rebuild:** `scratch/2026-12-02_rebuild/chain2/berkeley_housing_v4.db` sha256 c92ccaf6…; all JN-F gates PASS.
+  bp_issued 5,273 -> 5,373 (+100 = 34 Accela-issued masters; new baseline `reconciliation_baseline_2026-12-02.json`,
+  09-30i kept); CO 4,368 unchanged. Diff (`scratch/2026-12-02_refresh/diff.txt`): +26 projects (new ADUs, under
+  construction); 2372 Ellsworth 49u + 2800 Telegraph 18u + 3001 Benvenue entitled -> under_construction; 1521 Holly,
+  2227 Woolsey in_review -> UC; 1521 Stuart, 2633 Acton, 2740 Prince completed Nov 2026. Under construction 174/801u ->
+  202/896u (non-UC). 852 Contra Costa stays UC: record says Finaled but its Building Final was Disapproved 11/25.
+  `scratch/2026-12-02_rebuild/chain_halted/` = first run, halted correctly at the old baseline.
+- **Next (John):** swap chain2 in (snapshot live first), then regenerate the site (playbook C) and deploy. Code +
+  data + baseline uncommitted on dev until reviewed. Open: Planning sweep window 2026-11-25..28 timed out (retry);
+  61 Closed Expired masters (decide whether expiry is a build input).
+
 ## 2026-11-27 — Scratch chain-build DBs archived to T7; machine swap M1 → M2 in progress
 - **Scratch DBs moved (John: "go"):** 26 superseded v4 chain-build `.db` files (5.52 GB) from 14 `scratch/` folders
   (2026-07-02, 09-26_writetest, 09-28_evidence, 09-29_phase1/2/3, 09-30_cycle2/lineage/phase4/phase5/projects/rulings,

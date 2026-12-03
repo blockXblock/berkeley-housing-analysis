@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-01364",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00C8T&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:09:43.749930",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00C8T&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:01:35.715878",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -283,6 +283,38 @@
       "date": "09/24/2026",
       "time": "12:52 PM",
       "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1189225",
+      "date": "11/06/2026",
+      "time": "03:45 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1189467",
+      "date": "11/06/2026",
+      "time": "03:45 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1189186",
+      "date": "11/06/2026",
+      "time": "03:45 PM",
+      "inspector": "SR"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1189224",
+      "date": "11/06/2026",
+      "time": "03:45 PM",
+      "inspector": "SR"
     }
   ],
   "errors": [
@@ -292,9 +324,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 7,
-    "unique_inspection_count": 35,
-    "page_content_length": 669762,
-    "extraction_duration_seconds": 37.67
+    "total_pages": 8,
+    "unique_inspection_count": 39,
+    "page_content_length": 687920,
+    "extraction_duration_seconds": 38.42
   }
 }

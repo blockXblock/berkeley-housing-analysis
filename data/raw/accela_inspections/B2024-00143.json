@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-00143",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00180&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T13:54:38.335141",
+  "extraction_timestamp": "2026-12-02T18:15:20.158989",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -3545,6 +3545,158 @@
       "date": "10/15/2026",
       "time": "10:29 AM",
       "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Public Works 6100 Public Works Final Inspection",
+      "inspection_id": "1179299",
+      "date": "10/22/2026",
+      "time": "10:37 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1188060",
+      "date": "11/09/2026",
+      "time": "10:39 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1187901",
+      "date": "11/10/2026",
+      "time": "07:05 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1187902",
+      "date": "11/12/2026",
+      "time": "11:50 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Electrical 2100 Final Inspection",
+      "inspection_id": "1193191",
+      "date": "11/16/2026",
+      "time": "02:16 PM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1193980",
+      "date": "11/16/2026",
+      "time": "02:18 PM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1191580",
+      "date": "11/16/2026",
+      "time": "02:18 PM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1191621",
+      "date": "11/17/2026",
+      "time": "10:05 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1194865",
+      "date": "11/19/2026",
+      "time": "09:46 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1194866",
+      "date": "11/20/2026",
+      "time": "10:27 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Plumbing 4100 Plumbing Final Inspection",
+      "inspection_id": "1196780",
+      "date": "11/20/2026",
+      "time": "10:38 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1194868",
+      "date": "11/24/2026",
+      "time": "10:18 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1194867",
+      "date": "11/23/2026",
+      "time": "12:57 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1194869",
+      "date": "11/25/2026",
+      "time": "12:53 PM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1200184",
+      "date": "12/01/2026",
+      "time": "07:19 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1194870",
+      "date": "11/30/2026",
+      "time": "07:20 AM",
+      "inspector": "J"
+    },
+    {
+      "result": "Site Cancellation",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1194871",
+      "date": "12/01/2026",
+      "time": "10:40 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1201459",
+      "date": "12/01/2026",
+      "time": "10:41 AM",
+      "inspector": "Eric Cabana"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 3100 Mechanical Final",
+      "inspection_id": "1198951",
+      "date": "12/02/2026",
+      "time": "03:33 PM",
+      "inspector": "Eric Cabana"
     }
   ],
   "errors": [
@@ -3554,9 +3706,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 89,
-    "unique_inspection_count": 443,
-    "page_content_length": 3022834,
-    "extraction_duration_seconds": 182.37
+    "total_pages": 93,
+    "unique_inspection_count": 462,
+    "page_content_length": 3114433,
+    "extraction_duration_seconds": 198.61
   }
 }

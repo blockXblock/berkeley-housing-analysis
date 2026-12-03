@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-00541",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=0063J&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:44:10.463015",
+  "extraction_timestamp": "2026-12-02T19:08:53.287343",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -187,6 +187,14 @@
       "date": "08/13/2026",
       "time": "10:14 AM",
       "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Disapproved",
+      "type_code": "Building 1200 Building Final",
+      "inspection_id": "1194103",
+      "date": "11/19/2026",
+      "time": "11:11 AM",
+      "inspector": "Anthony Vergara"
     }
   ],
   "errors": [
@@ -197,8 +205,8 @@
     "page_title": "City of Berkeley",
     "requires_auth": false,
     "total_pages": 5,
-    "unique_inspection_count": 23,
-    "page_content_length": 534452,
-    "extraction_duration_seconds": 35.51
+    "unique_inspection_count": 24,
+    "page_content_length": 545897,
+    "extraction_duration_seconds": 36.3
   }
 }

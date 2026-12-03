@@ -1,7 +1,7 @@
 {
   "permit_number": "B2025-03278",
-  "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00KZC&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T17:21:25.006891",
+  "url": "https://aca-prod.accela.com/BERKELEY/Cap/./CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB25&capID2=00000&capID3=00KZC&agencyCode=BERKELEY&IsToShowInspection=",
+  "extraction_timestamp": "2026-12-02T19:27:41.938203",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -307,6 +307,54 @@
       "date": "10/06/2026",
       "time": "10:55 AM",
       "inspector": "J"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Plumbing 4050 Gas Test",
+      "inspection_id": "1180347",
+      "date": "10/27/2026",
+      "time": "09:25 PM",
+      "inspector": "hofmanpetr"
+    },
+    {
+      "result": "Cancelled",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1180346",
+      "date": "10/27/2026",
+      "time": "09:25 PM",
+      "inspector": "hofmanpetr"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Plumbing 4050 Gas Test",
+      "inspection_id": "1182380",
+      "date": "10/27/2026",
+      "time": "08:03 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1181540",
+      "date": "10/29/2026",
+      "time": "01:02 PM",
+      "inspector": "Anthony Vergara"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Building 1190 Wet Wall Tile Backing",
+      "inspection_id": "1182660",
+      "date": "10/27/2026",
+      "time": "07:15 AM",
+      "inspector": "Yvette Madrid"
+    },
+    {
+      "result": "Partially Approved",
+      "type_code": "Building 1180 Drywall",
+      "inspection_id": "1180382",
+      "date": "10/27/2026",
+      "time": "07:47 AM",
+      "inspector": "Yvette Madrid"
     }
   ],
   "errors": [
@@ -316,9 +364,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 8,
-    "unique_inspection_count": 38,
-    "page_content_length": 624922,
-    "extraction_duration_seconds": 37.39
+    "total_pages": 9,
+    "unique_inspection_count": 44,
+    "page_content_length": 664912,
+    "extraction_duration_seconds": 40.77
   }
 }

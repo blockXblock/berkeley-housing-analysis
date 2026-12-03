@@ -1,7 +1,7 @@
 {
   "permit_number": "B2024-02475",
   "url": "https://aca-prod.accela.com/BERKELEY/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=DUB24&capID2=00000&capID3=00GOF&agencyCode=BERKELEY&IsToShowInspection=",
-  "extraction_timestamp": "2026-10-20T16:19:26.003280",
+  "extraction_timestamp": "2026-12-02T19:04:36.198219",
   "extraction_method": "playwright_v2",
   "inspections": [
     {
@@ -155,6 +155,22 @@
       "date": "02/05/2026",
       "time": "02:10 PM",
       "inspector": "SR"
+    },
+    {
+      "result": "Rescheduled",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1189990",
+      "date": "11/10/2026",
+      "time": "12:47 PM",
+      "inspector": "joaquin pochat"
+    },
+    {
+      "result": "Approved",
+      "type_code": "Electrical 2040 Electrical Meter Release",
+      "inspection_id": "1190905",
+      "date": "11/13/2026",
+      "time": "02:34 PM",
+      "inspector": "SR"
     }
   ],
   "errors": [
@@ -164,9 +180,9 @@
     "final_pagination_state": "last_page",
     "page_title": "City of Berkeley",
     "requires_auth": false,
-    "total_pages": 4,
-    "unique_inspection_count": 19,
-    "page_content_length": 632472,
-    "extraction_duration_seconds": 33.63
+    "total_pages": 5,
+    "unique_inspection_count": 21,
+    "page_content_length": 633346,
+    "extraction_duration_seconds": 38.67
   }
 }

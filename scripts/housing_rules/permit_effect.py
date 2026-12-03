@@ -16,21 +16,46 @@ import json
 import re
 from pathlib import Path
 
-EVIDENCE = Path(__file__).resolve().parents[2] / "data/derived/permit_effect_evidence_2026-09-26_hcd.json"
+_DERIVED = Path(__file__).resolve().parents[2] / "data/derived"
+EVIDENCE = _DERIVED / "permit_effect_evidence_2026-09-26_hcd.json"
+# DECLARED SUPPLEMENTS (2026-12-02, John: "Use Accela dates"): readings of permits the base file never saw because
+# they are in no CPRA file -- permits issued after the last CPRA production, known from their Accela CapDetail page.
+# Same question, same HCD definitions, same model; the record read is the CapDetail page shaped as a CPRA row. A
+# supplement ADDS permits only: a permit the base file already read keeps the base reading (asserted in _load). A new
+# reading is a new row here, never an edit of an old file.
+SUPPLEMENTS = (
+    _DERIVED / "permit_effect_evidence_2026-12-02_accela.json",
+)
 ROLE = {"creates": "new_unit", "alters": "alteration", "demolishes": "demolition",
         "subpermit": "subsidiary", "not_housing": "non_housing", "unclear": "ambiguous"}
 _CHILD = re.compile(r"-(REV|DEF)\d+$")
 
 
+def _files():
+    return (EVIDENCE, *(p for p in SUPPLEMENTS if p.exists()))
+
+
 @functools.lru_cache(maxsize=1)
-def _load(path=EVIDENCE):
-    rows = json.loads(Path(path).read_text())
-    return {r["permit"]: r for r in rows}
+def _load():
+    out = {r["permit"]: r for r in json.loads(EVIDENCE.read_text())}
+    for sup in _files()[1:]:
+        rows = json.loads(sup.read_text())
+        clash = [r["permit"] for r in rows if r["permit"] in out]
+        assert not clash, f"{sup.name} re-reads permits the base evidence already read: {clash[:5]}"
+        out.update((r["permit"], r) for r in rows)
+    return out
 
 
-def evidence_hash(path=EVIDENCE):
-    """The classifier identity stamped on every label (ADR-002 staleness): the evidence file's content."""
-    return "permit_effect@" + hashlib.sha256(Path(path).read_bytes()).hexdigest()[:12]
+def evidence_hash():
+    """The classifier identity stamped on every label (ADR-002 staleness): the evidence files' content. With no
+    supplement present it is the base file's hash exactly as before; each supplement extends it."""
+    files = _files()
+    if len(files) == 1:
+        return "permit_effect@" + hashlib.sha256(EVIDENCE.read_bytes()).hexdigest()[:12]
+    h = hashlib.sha256()
+    for f in files:
+        h.update(hashlib.sha256(f.read_bytes()).digest())
+    return "permit_effect@" + h.hexdigest()[:12] + f"+{len(files) - 1}"
 
 
 def permit_effect(permit):

@@ -13,15 +13,15 @@ or "individual" (applicants); Rent Board tenancy dates are shown as the year. Th
 <!-- rows:start (written by gen_datasette_dbs.py) -->
 | table | rows |
 |---|---|
-| projects | 1,551 |
-| timeline | 12,187 |
-| people | 13,072 |
-| businesses | 282 |
-| city_records | 9,290 |
+| projects | 1,577 |
+| timeline | 12,224 |
+| people | 13,214 |
+| businesses | 294 |
+| city_records | 9,473 |
 | approval_times | 389 |
-| adu_rent_board | 684 |
-| permits | 2,449 |
-| parcels | 1,720 |
+| adu_rent_board | 683 |
+| permits | 2,484 |
+| parcels | 1,747 |
 | documents | 266 |
 <!-- rows:end -->
 

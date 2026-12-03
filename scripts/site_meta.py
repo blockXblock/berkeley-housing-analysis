@@ -61,6 +61,9 @@ DESC = {
    "machine."),
  "data-science-curriculum.html": ("Data Science Curriculum",
    "Rebuild Berkeley's housing record yourself, from the raw sources, across 18 notebooks."),
+ "corridors-2026-12.html": ("The corridors vote changes the map, not the math",
+   "The December 2026 vote on taller opportunity sites in the Elmwood, Solano and North Shattuck, against Berkeley's "
+   "own permit record and a pencil-out of what new buildings are worth: where new homes will come from, 2027-2030."),
  "mayor-briefing-2026-07.html": ("More Homes, Healthy Corridors",
    "A data briefing for the Mayor on what Berkeley's own housing records show works."),
  "berkeley-snapshot-2026-10.html": ("Berkeley Snapshot",

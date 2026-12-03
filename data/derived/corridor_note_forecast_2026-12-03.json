@@ -1,0 +1,240 @@
+{
+ "v4_sha": "c92ccaf6157f72a0",
+ "completed_by_year": {
+  "2024": {
+   "1 unit (ADU/house)": 91,
+   "50+": 605,
+   "2-4 (middle)": 11
+  },
+  "2019": {
+   "1 unit (ADU/house)": 109,
+   "20-49": 67,
+   "5-19": 26,
+   "50+": 120,
+   "2-4 (middle)": 4
+  },
+  "2018": {
+   "2-4 (middle)": 12,
+   "1 unit (ADU/house)": 65,
+   "5-19": 6,
+   "50+": 152
+  },
+  "2026": {
+   "2-4 (middle)": 16,
+   "1 unit (ADU/house)": 71,
+   "50+": 409
+  },
+  "2021": {
+   "1 unit (ADU/house)": 116,
+   "20-49": 84,
+   "5-19": 10,
+   "2-4 (middle)": 9,
+   "50+": 195
+  },
+  "2025": {
+   "20-49": 253,
+   "1 unit (ADU/house)": 97,
+   "2-4 (middle)": 36,
+   "50+": 175,
+   "5-19": 12
+  },
+  "2020": {
+   "1 unit (ADU/house)": 82,
+   "20-49": 41,
+   "2-4 (middle)": 4,
+   "50+": 281
+  },
+  "2022": {
+   "20-49": 133,
+   "50+": 599,
+   "2-4 (middle)": 10,
+   "1 unit (ADU/house)": 81,
+   "5-19": 6
+  },
+  "2023": {
+   "50+": 350,
+   "2-4 (middle)": 34,
+   "1 unit (ADU/house)": 102,
+   "20-49": 130,
+   "5-19": 15
+  }
+ },
+ "duration_years": {
+  "1 unit (ADU/house)": {
+   "n": 441,
+   "median": 1.0978781656399725
+  },
+  "2-4 (middle)": {
+   "n": 48,
+   "median": 1.8767967145790554
+  },
+  "5-19": {
+   "n": 3,
+   "median": 2.431211498973306
+  },
+  "20-49": {
+   "n": 14,
+   "median": 1.6632443531827517
+  },
+  "50+": {
+   "n": 23,
+   "median": 1.839835728952772
+  }
+ },
+ "forecast": {
+  "2027": {
+   "one_unit": 92,
+   "two_to_four": 23,
+   "five_plus_building": 495,
+   "five_plus_new_starts": 0,
+   "corridor_rezoned": 0,
+   "expected": 610,
+   "slow": 104,
+   "slow_parts": {
+    "one_unit": 81,
+    "two_to_four": 10,
+    "five_plus_building": 13,
+    "five_plus_new_starts": 0
+   }
+  },
+  "2028": {
+   "one_unit": 92,
+   "two_to_four": 23,
+   "five_plus_building": 208,
+   "five_plus_new_starts": 0,
+   "corridor_rezoned": 0,
+   "expected": 323,
+   "slow": 542,
+   "slow_parts": {
+    "one_unit": 81,
+    "two_to_four": 10,
+    "five_plus_building": 451,
+    "five_plus_new_starts": 0
+   }
+  },
+  "2029": {
+   "one_unit": 92,
+   "two_to_four": 23,
+   "five_plus_building": 18,
+   "five_plus_new_starts": 441,
+   "corridor_rezoned": 0,
+   "expected": 574,
+   "slow": 503,
+   "slow_parts": {
+    "one_unit": 81,
+    "two_to_four": 10,
+    "five_plus_building": 257,
+    "five_plus_new_starts": 155
+   }
+  },
+  "2030": {
+   "one_unit": 92,
+   "two_to_four": 23,
+   "five_plus_building": 0,
+   "five_plus_new_starts": 441,
+   "corridor_rezoned": 0,
+   "expected": 556,
+   "slow": 246,
+   "slow_parts": {
+    "one_unit": 81,
+    "two_to_four": 10,
+    "five_plus_building": 0,
+    "five_plus_new_starts": 155
+   }
+  }
+ },
+ "five_plus_under_construction": [
+  [
+   "B2021-04232",
+   54,
+   "2025-02-27",
+   "2027",
+   "2028"
+  ],
+  [
+   "B2022-04242",
+   17,
+   "2025-09-08",
+   "2028",
+   "2029"
+  ],
+  [
+   "B2022-05881",
+   54,
+   "2025-12-18",
+   "2028",
+   "2029"
+  ],
+  [
+   "B2022-05957",
+   13,
+   "2024-09-05",
+   "2027",
+   "2027"
+  ],
+  [
+   "B2024-00143",
+   36,
+   "2025-06-03",
+   "2027",
+   "2028"
+  ],
+  [
+   "B2024-01268",
+   50,
+   "2026-03-26",
+   "2028",
+   "2029"
+  ],
+  [
+   "B2024-01924",
+   207,
+   "2024-12-16",
+   "2027",
+   "2028"
+  ],
+  [
+   "B2024-02966",
+   110,
+   "2025-05-06",
+   "2027",
+   "2028"
+  ],
+  [
+   "B2024-05944",
+   69,
+   "2025-09-04",
+   "2027",
+   "2029"
+  ],
+  [
+   "B2025-00168",
+   6,
+   "2025-07-30",
+   "2027",
+   "2028"
+  ],
+  [
+   "B2025-03529",
+   38,
+   "2026-05-20",
+   "2028",
+   "2028"
+  ],
+  [
+   "B2025-05618",
+   18,
+   "2026-09-21",
+   "2029",
+   "2029"
+  ],
+  [
+   "B2025-05654",
+   49,
+   "2026-09-22",
+   "2028",
+   "2029"
+  ]
+ ],
+ "method": "corridor_note_forecast.py -- figures for docs/corridors-2026-12.html (the 2026-12-01 corridors vote note). Read-only.\n\nLive v4: completed units by year and building size (non-UC), first-BP -> completion times, the not-yet-complete stock,\nand a 2027-2030 completion estimate in two whole scenarios (expected / slow).\n\nMethod (stated on the page):\n  * 5+ unit buildings ALREADY under construction: completion year = first-BP date + the record's median BP->completion\n    time for its size class (completions 2022-26); 'slow' case = + the 75th percentile. A building never inspected adds\n    half a year. A date already past rolls to 2027. 3051 Adeline (no inspection since 2021) is left out.\n  * NEW 5+ starts: none of the 6,854 entitled units is assumed to start beyond the recent pace -- 2026's 155 units\n    (low) to the 2022-25 average (high) -- finishing 1.8 years after the start (start 2027 -> done 2029).\n  * 1-unit (ADU/house) and 2-4 unit: the 2022-25 range of completions per year, held flat.\n  * The rezoned opportunity sites: 0 (no project filed; at today's market no corridor parcel pencils at any height).\n"
+}

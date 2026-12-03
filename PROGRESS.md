@@ -5,6 +5,21 @@
 
 ---
 
+## 2026-12-03 — Corridors vote note at docs/corridors-2026-12.html (dev `86ceef9a`; not deployed)
+- John: a note responding to the 2026-12-01 Council vote (opportunity sites 5 / 7 / 7 stories, C-E / C-SO / C-NS):
+  zoning changes the business environment for existing shops without changing development economics. Source for the
+  vote: artifact "Berkeley Corridors Zoning Vote" (public, from a full recording; final roll call not fully audible).
+- Evidence: JN-O pencil-out (results 2026-10-28, pre-vote zoning; best-height columns ignore zoning): 0 of 133 corridor
+  parcels pencil at base, any height 2-12; favorable case 25/29 C-E, 17/55 C-SO, 32/49 C-NS. Elmwood's 4 sites:
+  negative residual land value at every height; 7-Eleven and Nabolom bound by existing-use value. Pipeline: 6,854
+  entitled units not started; 5+ starts 4-11 buildings/yr since 2017, 2026 = 4 bldgs / 155u; filing->BP median 2.4 yr
+  (34 bldgs since 2022), build 1.7-1.8 yr; only corridor project 2109 Virginia (131u, entitled 2026-02, not started).
+- Forecast (`scripts/v4/corridor_note_forecast.py` -> `data/derived/corridor_note_forecast_2026-12-03.json`):
+  expected 610 / 323 / 574 / 556 (2027-30), slow 104 / 542 / 503 / 246; rezoned sites 0. Kept to 2030 (John asked
+  about 2035/2040; past 2030 every unit is an unfiled project, so only a labeled conditional scenario on the page).
+- Home-page button + site_nav (Housing) + site_meta. Datasette counts committed `110e3b61`.
+- **John:** deploy (push main) with the 12-03 site regeneration; `flyctl deploy` for Datasette.
+
 ## 2026-12-03 — SWAPPED: live v4 = c92ccaf6 (Accela issuance + inspection refresh); site regenerated (dev `08fa2c91`)
 - John ran the swap (my snapshot cp was denied by permissions, as on 10-31). Snapshot
   `databases/keep_snapshot_2026-12-03_pre-accela-refresh.db` (b93c51c1). Live: sha **c92ccaf6157f72a0**, r--r--r--,

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berkeley's Housing Future, as of December 5, 2026 — BerkeleyBuild</title>
+<style>
+  :root { --ink:#1a202c; --mute:#5a6474; --rule:#e2e8f0; --card:#f7fafc; --navy:#1a365d; --gold:#d69e2e;
+          --s1:#257de0; --s2:#f47230; --s3:#00b894; --surface:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--surface); color:var(--ink);
+         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:2.2rem 1.25rem 4rem; }
+  .kicker { text-transform:uppercase; letter-spacing:.12em; font-size:.8rem; color:var(--gold); font-weight:700; margin:0 0 .6rem; }
+  h1 { font-size:clamp(1.9rem,4.2vw,2.6rem); line-height:1.12; margin:0 0 1rem; color:var(--navy); letter-spacing:-.01em; }
+  .dek { font-size:1.2rem; line-height:1.5; color:#2d3748; margin:0 0 1.2rem; }
+  h2 { font-size:1.45rem; line-height:1.25; color:var(--navy); margin:2.6rem 0 .8rem; padding-top:1rem; border-top:3px solid var(--navy); }
+  h3 { font-size:1.08rem; margin:1.4rem 0 .4rem; }
+  p, li { max-width:70ch; }
+  a { color:#2b6cb0; }
+  .byline { font-size:.9rem; color:var(--mute); margin:0 0 1.5rem; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr)); gap:1rem; margin:1.6rem 0; }
+  .tile { border-top:3px solid var(--navy); padding-top:.5rem; }
+  .tile b { display:block; font-size:2rem; line-height:1.1; color:var(--navy); font-variant-numeric:tabular-nums; }
+  .tile span { font-size:.9rem; color:var(--mute); }
+  .note { background:var(--card); border-left:4px solid var(--gold); padding:.8rem 1rem; margin:1.2rem 0; font-size:.95rem; }
+  .note p { margin:.3rem 0; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; margin:.8rem 0 1.2rem; font-variant-numeric:tabular-nums; }
+  th, td { text-align:right; padding:.45rem .6rem; border-bottom:1px solid var(--rule); white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; white-space:normal; }
+  th { font-size:.85rem; color:var(--mute); border-bottom:2px solid var(--ink); font-weight:600; }
+  tr.total td { font-weight:700; border-top:2px solid var(--ink); }
+  td.zero { color:#c53030; font-weight:700; }
+  .fig { margin:1.4rem 0 .4rem; }
+  .figt { font-weight:700; margin:0 0 .2rem; }
+  .figs { font-size:.88rem; color:var(--mute); margin:0 0 .6rem; }
+  .legend { display:flex; flex-wrap:wrap; gap:.4rem 1.2rem; font-size:.88rem; color:var(--ink); margin:.2rem 0 .5rem; }
+  .legend i { display:inline-block; width:.85rem; height:.85rem; border-radius:3px; vertical-align:-.1rem; margin-right:.35rem; }
+  .legend .est { background:repeating-linear-gradient(135deg,#a0aec0 0 2px,transparent 2px 5px); border:1px solid #a0aec0; }
+  .legend .slow { width:1.2rem; height:0; border-top:2px dashed var(--ink); border-radius:0; vertical-align:.2rem; }
+  #chart { position:relative; }
+  #chart svg { width:100%; height:auto; display:block; }
+  #tip { position:absolute; pointer-events:none; background:#1a202c; color:#fff; font-size:.82rem; line-height:1.4;
+         padding:.45rem .6rem; border-radius:4px; opacity:0; transition:opacity .1s; white-space:nowrap; z-index:5; }
+  details { margin:.6rem 0 1rem; }
+  summary { cursor:pointer; font-size:.92rem; color:#2b6cb0; }
+  .src { font-size:.85rem; color:var(--mute); }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); }
+  @media (max-width:600px) { body { font-size:16px; } th, td { padding:.4rem .35rem; } }
+
+  .banner { background:linear-gradient(135deg,#002676,#003262); color:#fff; border-left:4px solid #FDB515; border-radius:12px; padding:1.4rem 1.4rem 1.2rem; margin:0 0 1.4rem; }
+  .banner .kicker { color:#FDB515; margin:0 0 .4rem; }
+  .banner h1 { color:#FDB515; margin:0 0 .3rem; }
+  .banner .asof { margin:0; font-size:1rem; color:#e6ecf5; }
+  h2.part { border-top:6px double var(--navy); margin-top:3.4rem; font-size:1.7rem; }
+  .printbtn { font:inherit; font-size:.9rem; padding:.35rem .8rem; border:1px solid var(--rule); border-radius:6px; background:#fff; cursor:pointer; }
+  @page { size: letter; margin: .45in .5in; }
+  @media print {
+    .bb-nav, .printbtn, footer { display:none !important; }
+    body { font-size:9.2pt; line-height:1.3; }
+    main { max-width:none; padding:0; }
+    p, li { max-width:none; margin:.25rem 0; }
+    ul { margin:.2rem 0; padding-left:1.1rem; }
+    .dek { font-size:10.5pt; line-height:1.3; margin:.2rem 0 .4rem; }
+    .banner { background:none; color:var(--ink); border:2.5px solid #003262; border-radius:8px; padding:.35rem .7rem; margin:0 0 .4rem; }
+    .banner h1 { color:var(--ink); font-size:18pt; margin:0; } .banner .asof { color:var(--ink); font-size:9pt; } .banner .kicker { color:#003262; font-size:7.5pt; margin:0; }
+    h2 { margin:.6rem 0 .2rem; padding-top:.25rem; border-top-width:2px; font-size:11.5pt; break-after:avoid; }
+    h2.part { break-before:page; margin-top:0; font-size:14pt; }
+    .scroll { overflow:visible; }
+    table { font-size:8.3pt; margin:.25rem 0 .35rem; } th, td { padding:.08rem .35rem; } th { font-size:7.8pt; }
+    th:first-child, td:first-child { white-space:nowrap; }
+    tr, .dek { break-inside:avoid; }
+    a { color:inherit; text-decoration:none; }
+  }
+</style>
+<!-- BEGIN site_meta (generated by scripts/site_meta.py — do not hand-edit) -->
+<meta name="description" content="A two-part summary from the City's own records: 11,318 homes approved or proposed, why approved homes aren't getting built, what the corridor rezoning and Middle Housing can and can't do, and every project building today.">
+<link rel="canonical" href="https://berkeleybuild.com/housing-future-2026-12.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BerkeleyBuild">
+<meta property="og:title" content="Berkeley's Housing Future, as of December 5, 2026 — BerkeleyBuild">
+<meta property="og:description" content="A two-part summary from the City's own records: 11,318 homes approved or proposed, why approved homes aren't getting built, what the corridor rezoning and Middle Housing can and can't do, and every project building today.">
+<meta property="og:url" content="https://berkeleybuild.com/housing-future-2026-12.html">
+<meta property="og:image" content="https://berkeleybuild.com/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BerkeleyBuild — Berkeley's housing pipeline, from the city's own records">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Berkeley's Housing Future, as of December 5, 2026 — BerkeleyBuild">
+<meta name="twitter:description" content="A two-part summary from the City's own records: 11,318 homes approved or proposed, why approved homes aren't getting built, what the corridor rezoning and Middle Housing can and can't do, and every project building today.">
+<meta name="twitter:image" content="https://berkeleybuild.com/og-card.png">
+<!-- END site_meta -->
+</head>
+<body>
+<!-- BEGIN site_nav (generated by scripts/site_nav.py — do not hand-edit) -->
+<style>
+  .bb-nav { position: static; top: 0; z-index: 1000; background: rgba(255,255,255,.97); border-bottom: 1px solid #e2e8f0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.4; }
+  .bb-nav .in { max-width: 1000px; margin: 0 auto; padding: .55rem 1.25rem; display: flex; align-items: center; gap: 1.1rem;
+                box-sizing: border-box; }
+  .bb-nav .logo { font-weight: 900; color: #1a365d; text-decoration: none; font-size: 1.1rem; margin-right: auto; letter-spacing: -.01em; }
+  .bb-nav .logo span { color: #d69e2e; }
+  .bb-nav a.m { color: #4a5568; text-decoration: none; font-weight: 700; font-size: .98rem; padding: .3rem 0; border-bottom: 3px solid transparent; }
+  .bb-nav a.m[aria-current=page] { color: #1a365d; border-bottom-color: #ffd166; }
+  .bb-nav a.m:hover { color: #1a365d; }
+  @media (max-width: 480px) { .bb-nav .in { gap: .75rem; padding: .55rem .9rem; } .bb-nav .logo { font-size: 1rem; }
+                              .bb-nav a.m { font-size: .9rem; } }
+  @media (max-width: 360px) { .bb-nav .in { gap: .45rem; padding: .5rem .5rem; } .bb-nav .logo { font-size: .85rem; }
+                              .bb-nav a.m { font-size: .8rem; } }
+</style>
+<nav class="bb-nav" aria-label="BerkeleyBuild"><div class="in"><a class="logo" href="./">Berkeley<span>Build</span></a><a class="m" href="./" aria-current=page>Housing</a><a class="m" href="berkeley.html">Berkeley</a><a class="m" href="learn.html">Learn</a><a class="m" href="tours/">Tours</a></div></nav>
+<!-- END site_nav -->
+<main>
+<header class="banner">
+  <p class="kicker">BerkeleyBuild · Housing summary</p>
+  <h1>Berkeley&rsquo;s Housing Future</h1>
+  <p class="asof">As of December 5, 2026 &middot; from the City&rsquo;s own permit and inspection records</p>
+</header>
+<p><button class="printbtn" type="button" onclick="window.print()">Print this summary</button></p>
+<p class="dek">Berkeley today has 55,521 homes and apartments. Berkeley&#x27;s new-housing pipeline holds 11,318 more, approved or proposed but not yet built: one for every five that exist. 4,615 have been built since 2018, and 511 in the last 12 months. All counts come from the City&#x27;s own permit and inspection records; UC Berkeley dorms are counted separately.</p>
+<p class="dek">Approval is no longer what holds Berkeley back. At today&#x27;s rents, costs and interest rates, new apartment buildings don&#x27;t pencil at any height, so the December 1 corridor rezoning and the Middle Housing ordinance add room to build but not homes.</p>
+<h2>Berkeley today</h2>
+<p>Berkeley has 127,654 residents and 55,521 homes: 2.30 residents per home, or 2.13 people per occupied home once the 21,609 people in dorms and other group housing are set aside.</p>
+<div class="scroll"><table><thead><tr><th>January 1</th><th>2020</th><th>2026</th><th>Change</th></tr></thead><tbody><tr><td>Residents</td><td>127,560</td><td>127,654</td><td>+94</td></tr><tr><td>In dorms and group housing</td><td>20,925</td><td>21,609</td><td>+684</td></tr><tr><td>Housing units</td><td>52,331</td><td>55,521</td><td>+3,190</td></tr><tr><td>Occupied housing units</td><td>47,606</td><td>49,719</td><td>+2,113</td></tr><tr><td>Vacancy rate</td><td>9.0%</td><td>10.4%</td><td>+1.4 pts</td></tr><tr><td>Residents per housing unit</td><td>2.44</td><td>2.30</td><td>−0.14</td></tr><tr><td>People per occupied home</td><td>2.24</td><td>2.13</td><td>−0.11</td></tr><tr><td>Units in buildings of 5+</td><td>18,335</td><td>20,957</td><td>+2,622</td></tr></tbody></table></div>
+<p>Source: <a href="https://dof.ca.gov/Forecasting/Demographics/Estimates/e-5-population-and-housing-estimates-for-cities-counties-and-the-state-2020-2026/">California Department of Finance</a>. Housing grew 6% since 2020 while population held flat, so homes per person rose.</p>
+<h2>The pipeline today</h2>
+<p>Six in ten unbuilt homes are already approved: 6,854 entitled units have no building permit pulled yet.</p>
+<div class="scroll"><table><thead><tr><th>Stage</th><th>Projects</th><th>Units</th></tr></thead><tbody><tr><td>Under review</td><td>143</td><td>3,431</td></tr><tr><td>Entitled, not started</td><td>167</td><td>6,854</td></tr><tr><td>Under construction</td><td>202</td><td>896</td></tr><tr><td>Stalled (no recent activity)</td><td>62</td><td>137</td></tr><tr><td><strong>Not yet built</strong></td><td><strong>574</strong></td><td><strong>11,318</strong></td></tr></tbody></table></div>
+<p>UC Berkeley is building separately: about 5,010 beds in four projects (Anchor House 772 beds, complete; 2200 Bancroft 1,625 and People&#x27;s Park 1,113, under construction; Anna Head about 1,500, pre-application). UC housing is exempt from City permitting and does not count toward RHNA.</p>
+<h2>Why approved homes aren&#x27;t getting built</h2>
+<p>Approval is not the bottleneck: at today&#x27;s rents, costs and interest rates, new apartment buildings don&#x27;t pencil.</p>
+<ul><li><strong>Starts are few.</strong> Berkeley has started 4 to 11 buildings of 5+ units a year since 2017; 2026 has seen 4, with 155 homes.</li><li><strong>It takes about four years.</strong> Filing to building permit has a median of 2.4 years; construction takes another 1.7 to 1.8.</li><li><strong>New buildings don&#x27;t pay for themselve</strong><strong>s.</strong> On the College, Solano and North Shattuck corridors (335 parcels, including both sides of College from Dwight to Alcatraz), no new apartment building pencils at today&#x27;s rents, costs and interest rates, at any height from 2 to 30 stories, whatever the zoning allows.</li><li><strong>Outlook.</strong> About 2,063 completions are expected in 2027–2030 (1,395 in a slow scenario), all from projects already filed; rezoned sites add none.</li></ul>
+<p><strong>The December 1 rezoning will add no homes for years.</strong> A project filed on a rezoned corridor site in early 2027 would, at today&#x27;s medians, get its building permit around 2029 and be finished around 2031. So the forecast through 2030 counts zero homes from rezoned sites. And at today&#x27;s market no corridor parcel pencils at any height from 2 to 30 stories, so there is nothing yet to start down that road.</p>
+<p><strong>No cap on homes per acre means fewer family homes.</strong> On opportunity sites in all three corridors, the Council dropped the cap of 85 to 140 homes per acre that City staff had proposed. A developer can then fill the same building with studios and one-bedrooms instead of two- and three-bedroom family homes. On the 7-Eleven site at 5 stories, that is 68 studios against 33 family-sized homes. Small apartments do not make the building pencil either (about 2.1 times today&#x27;s rents needed for either mix), but the rule tilts new housing toward single people. Extended citywide, it would work against welcoming young families to Berkeley.</p>
+<p>Detail: <a href="corridors-2026-12.html">The Corridors Vote</a>.</p>
+<h2>Middle Housing: a year in, no new homes</h2>
+<p>The Middle Housing ordinance, in effect since November 1, 2025, allows up to eight homes on a typical 5,000-square-foot lot across residential Berkeley; in its first ten and a half months it drew proposals for a net 16 new homes, and none is finished.</p>
+<p><strong>What the ordinance allows.</strong> Duplexes through small apartment buildings in the R-1, R-2, R-2A and MU-R zones, up to 35 feet, 60% lot coverage, approved ministerially in as little as 30 days with no appeal. The fire-hazard hills are excluded. On paper, the eligible lots could hold about 105,000 more homes than they do today.</p>
+<p><strong>What owners have done with it</strong> (applications November 1, 2025 to September 19, 2026):</p>
+<div class="scroll"><table><thead><tr><th>Measure</th><th>Count</th></tr></thead><tbody><tr><td>Applications filed (31 distinct projects)</td><td>32</td></tr><tr><td>Projects that add homes</td><td>9</td></tr><tr><td>Projects that are additions or remodels, no new home</td><td>21</td></tr><tr><td>Projects that remove a home</td><td>1</td></tr><tr><td>Net new homes proposed</td><td>+16</td></tr><tr><td>Largest project</td><td>4 homes</td></tr><tr><td>Approved by Planning</td><td>17</td></tr><tr><td>Under construction and adding homes</td><td>2</td></tr><tr><td>Finished</td><td>0</td></tr></tbody></table></div>
+<p>The two building sites are 2808 Ninth Street (duplex plus a unit over the garage, net +2; plumbing rough-in inspected November 17) and 1521 Holly Street (net +1; shear-wall inspection December 2). At the pipeline&#x27;s 1.7-year median build time, neither is likely to finish before mid-2027.</p>
+<p><strong>Why so little.</strong> Most owners use the ordinance as a faster path to enlarge a single-family house. Over the same months, the ADU route drew 217 building applications and 15 finished units. And at today&#x27;s market, new buildings don&#x27;t pencil anywhere in Berkeley.</p>
+<h2>Homes finished each year</h2>
+<p>Our permit-based count finds 4,119 homes finished in 2018–2025, 97 more than the 4,022 the City reported to the state.</p>
+<div class="scroll"><table><thead><tr><th>Year</th><th>Our count</th><th>City APR</th><th>Difference</th></tr></thead><tbody><tr><td>2026 (to Dec 5)</td><td>496</td><td>not yet filed</td><td>—</td></tr><tr><td>2025</td><td>571</td><td>492</td><td>+79</td></tr><tr><td>2024</td><td>707</td><td>708</td><td>−1</td></tr><tr><td>2023</td><td>626</td><td>716</td><td>−90</td></tr><tr><td>2022</td><td>830</td><td>828</td><td>+2</td></tr><tr><td>2021</td><td>416</td><td>331</td><td>+85</td></tr><tr><td>2020</td><td>410</td><td>405</td><td>+5</td></tr><tr><td>2019</td><td>326</td><td>313</td><td>+13</td></tr><tr><td>2018</td><td>233</td><td>229</td><td>+4</td></tr></tbody></table></div>
+<p>The <a href="housing-audit.html">Housing Audit</a> explains each year&#x27;s gap.</p>
+<h2 class="part">The detail</h2>
+<h2>Taller buildings don&#x27;t pencil either</h2>
+<p>On the four Elmwood opportunity sites, no height from 3 to 30 stories pencils at today&#x27;s market; the cheapest height is 6 stories, and every building still needs about twice today&#x27;s new-building rents.</p>
+<div class="scroll"><table><thead><tr><th>Stories (height)</th><th>Construction</th><th>2887 College (7-Eleven)</th><th>2901 College (Nabolom)</th><th>2711 Ashby Pl (Wells Fargo lot)</th><th>2701–2709 Webster (Post Office)</th></tr></thead><tbody><tr><td>3 (35 ft)</td><td>Wood</td><td>2.82×</td><td>3.77×</td><td>2.64×</td><td>2.49×</td></tr><tr><td>4 (45 ft)</td><td>Wood</td><td>2.37×</td><td>3.00×</td><td>2.04×</td><td>2.08×</td></tr><tr><td>5 (55 ft)</td><td>Wood over concrete podium</td><td>2.19×</td><td>2.72×</td><td>1.98×</td><td>2.02×</td></tr><tr><td><strong>6 (65 ft)</strong></td><td><strong>Wood over concrete podium</strong></td><td><strong>2.04×</strong></td><td><strong>2.48×</strong></td><td><strong>1.96×</strong></td><td><strong>1.93×</strong></td></tr><tr><td>7 (75 ft)</td><td>Type III over podium</td><td>2.33×</td><td>2.68×</td><td>2.23×</td><td>2.20×</td></tr><tr><td>8 (85 ft)</td><td>Type III over podium</td><td>2.24×</td><td>2.53×</td><td>2.19×</td><td>2.17×</td></tr><tr><td>9 (95 ft)</td><td>Concrete/steel</td><td>2.65×</td><td>2.89×</td><td>2.54×</td><td>2.55×</td></tr><tr><td>12 (125 ft)</td><td>Concrete/steel</td><td>2.54×</td><td>2.70×</td><td>2.50×</td><td>2.47×</td></tr><tr><td>16 (165 ft)</td><td>Concrete/steel</td><td>2.47×</td><td>2.60×</td><td>2.44×</td><td>2.43×</td></tr><tr><td>23 (235 ft)</td><td>Concrete/steel</td><td>2.40×</td><td>2.48×</td><td>2.38×</td><td>2.37×</td></tr><tr><td>30 (305 ft)</td><td>Concrete/steel</td><td>2.37×</td><td>2.43×</td><td>2.34×</td><td>2.34×</td></tr></tbody></table></div>
+<p>Each cell is how many times today&#x27;s new-building rents the building would need to pencil (1.00× = pencils today). Citywide, no parcel pencils at any height up to 30 stories.</p>
+<h2>Every home finished in 2026</h2>
+<p>Berkeley finished 496 homes in 82 projects in 2026, through December 5.</p>
+<div class="scroll"><table><thead><tr><th>Project</th><th>Homes</th><th>Finished</th></tr></thead><tbody><tr><td>2127 Dwight Way</td><td>58</td><td>Apr 15</td></tr><tr><td>3030 Telegraph Ave</td><td>144</td><td>Apr 16</td></tr><tr><td>1752 Shattuck Ave</td><td>72</td><td>May 26</td></tr><tr><td>2587 Telegraph Ave (6 very-low-income)</td><td>52</td><td>Jun 30</td></tr><tr><td>2538 Durant Ave</td><td>83</td><td>Jul 9</td></tr><tr><td>77 small projects of 1–4 homes (67 single units)</td><td>87</td><td>Jan–Nov</td></tr><tr><td><strong>Total</strong></td><td><strong>496</strong></td><td></td></tr></tbody></table></div>
+<h2>Every project building today</h2>
+<p>132 projects with 745 homes are under construction, with City inspections under way; ten buildings of 5+ homes hold 596 of them.</p>
+<div class="scroll"><table><thead><tr><th>Address</th><th>Homes</th><th>Building permit</th><th>Latest inspection</th></tr></thead><tbody><tr><td>1598 University Ave</td><td>207</td><td>Jul 15, 2024</td><td>Dec 2, 2026</td></tr><tr><td>1701 San Pablo Ave</td><td>110</td><td>May 6, 2025</td><td>Oct 7, 2026</td></tr><tr><td>2300 Ellsworth St</td><td>69</td><td>Sep 4, 2025</td><td>Dec 2, 2026</td></tr><tr><td>2024 Ashby Ave</td><td>50</td><td>Mar 26, 2026</td><td>Nov 24, 2026</td></tr><tr><td>2372 Ellsworth St</td><td>49</td><td>Sep 22, 2026</td><td>Dec 2, 2026</td></tr><tr><td>2442 Haste St</td><td>38</td><td>May 20, 2026</td><td>Nov 25, 2026</td></tr><tr><td>2403 San Pablo Ave</td><td>36</td><td>Jun 3, 2025</td><td>Dec 2, 2026</td></tr><tr><td>2800 Telegraph Ave</td><td>18</td><td>Sep 21, 2026</td><td>Nov 17, 2026</td></tr><tr><td>2328 Channing Way</td><td>13</td><td>Sep 5, 2024</td><td>Nov 10, 2026</td></tr><tr><td>2330 Blake St</td><td>6</td><td>Jul 30, 2025</td><td>Nov 20, 2026</td></tr></tbody></table></div>
+<p><strong>Smaller projects, 1–4 homes (149 homes; more than one shown in parentheses):</strong> 1522 Ada St, 1530 Addison St, 1916 Alcatraz Ave, 2743 Alcatraz Ave, 1640 Allston Way, 1320 Arch St, 98 Avenida Dr (2), 1618 Belvedere Ave, 3001 Benvenue Ave, 3019 Benvenue Ave, 2316 Bonar St, 1321 California St, 1732 California St (2), 1436 Campus Dr, 1577 Campus Dr, 1690 Capistrano Ave, 928 Carleton St, 811 Cedar St, 944 Channing Way (2), 2211 Channing Way (2), 2215 Channing Way (2), 2325 Channing Way (2), 2623 College Ave (2), 852 Contra Costa Ave, 945 Creston Rd (2), 1446 Curtis St, 2901 Deakin St, 1320 Derby St, 2511 Derby St, 2673 Derby St, 1225 Dwight Way, 1718 Dwight Way, 2336 Dwight Way, 2338 Dwight Way, 1405 Edith St, 3135 Eton Ave, 941 Euclid Ave, 2215 Eunice St, 160 Fairlawn Dr, 1613 Fifth St, 1855 Franklin St, 2922 Garber St, 1526 Grant St, 1933 Grant St, 2328 Grant St, 2411 Grant St, 1890 Harmon St, 1330 Haskell St (2), 1340 Haskell St (2), 1173 Hearst Ave (2), 2567 Hilgard Ave, 1521 Holly St (2), 1228 Hopkins St, 1627 Jaynes St (2), 806 Jones St, 1215 Josephine St, 1604 Josephine St, 1644 Kains Ave, 998 Keeler Ave, 1048 Keith Ave, 1087 Keith Ave, 1581 Le Roy Ave (4), 3149 Lewiston Ave, 1808 Martin Luther King Jr Way, 1905 Martin Luther King Jr Way (2), 2800 Martin Luther King Jr Way, 1030 Middlefield Rd, 1283 Monterey Ave, 1912 Monterey Ave, 1332 Neilson St, 2126 Ninth St, 2808 Ninth St (3), 2811 Ninth St, 1110 Oxford St, 1650 Oxford St (3), 1117 Parker St, 1314 Parker St, 1543 Parker St, 2217 Parker St, 2670 Parker St, 1312 Peralta Ave, 1335 Peralta Ave, 1418 Peralta Ave, 2638 Piedmont Ave, 1626 Prince St, 2708 Prince St (3), 2520 Regent St, 3025 Regent St, 34 Rock Ln, 1515 Rose St, 1913 Rose St, 2707 Rose St (2), 2851 Russell St, 2420 Sacramento St, 2323 Seventh St (2), 1464 Sixth St (3), 1614 Sixth St (3), 1731 Sixth St, 2208 Sixth St, 1641 63rd St, 1813 63rd St, 1724 Sonoma Ave, 2325 Spaulding Ave, 401 Spruce St, 987 Spruce St, 1428 Spruce St, 1608 Tenth St, 2520 Tenth St, 1109 The Alameda, 126 The Uplands, Virginia St (2), 1557 Visalia Ave, 2825 Wallace St, 1225 Ward St, 1902 Ward St, 2330 West St, 1840 Woolsey St, 2022 Woolsey St, 2227 Woolsey St.</p>
+<p>Another 70 projects with 151 homes hold building permits but show no recent construction, among them 1740 San Pablo Ave (54) and 2317 Channing Way (17). UC Berkeley is building 2,738 student beds at 2200 Bancroft Way and People&#x27;s Park (2556 Haste St).</p>
+<h2>Is the pipeline speeding up?</h2>
+<p>Construction is getting faster, but approvals are not: for buildings of 5+ homes, building took a median 1.5 years in 2026 against 3.0 in 2022, while approval took 1.7 years, the slowest of any year since 2017.</p>
+<div class="scroll"><table><thead><tr><th>Year</th><th>Filing to approval</th><th>Approval to building permit</th><th>Building permit to finished</th></tr></thead><tbody><tr><td>2026</td><td>1.7 (11)</td><td>2.2 (4)</td><td>1.5 (5)</td></tr><tr><td>2025</td><td>1.2 (11)</td><td>2.1 (6)</td><td>1.7 (10)</td></tr><tr><td>2024</td><td>1.2 (13)</td><td>1.2 (8)</td><td>1.7 (6)</td></tr><tr><td>2023</td><td>1.1 (20)</td><td>3.1 (9)</td><td>1.8 (9)</td></tr><tr><td>2022</td><td>1.1 (6)</td><td>2.1 (7)</td><td>3.0 (7)</td></tr><tr><td>2021</td><td>0.7 (7)</td><td>1.6 (5)</td><td>2.3 (6)</td></tr><tr><td>2020</td><td>1.1 (12)</td><td>1.5 (5)</td><td>2.7 (4)</td></tr><tr><td>2019</td><td>1.1 (8)</td><td>1.6 (3)</td><td>2.1 (6)</td></tr></tbody></table></div>
+<p>Median years (number of projects). The real speedup is the approval route: ministerial approvals under SB 35 and AB 2011 took a median 106 days, against 402 for discretionary review.</p>
+<h2>City inspections on housing permits</h2>
+<p>City building inspectors recorded 5,000–8,000 inspections a year on housing permits since 2021, on almost every working day.</p>
+<div class="scroll"><table><thead><tr><th>Year</th><th>Inspections</th><th>Approved or partly approved</th><th>Disapproved</th><th>Days with inspections</th><th>Permits inspected</th></tr></thead><tbody><tr><td>2026 (partial)</td><td>5,880</td><td>3,757</td><td>731</td><td>249</td><td>340</td></tr><tr><td>2025</td><td>6,560</td><td>4,041</td><td>903</td><td>269</td><td>351</td></tr><tr><td>2024</td><td>6,759</td><td>4,136</td><td>825</td><td>275</td><td>306</td></tr><tr><td>2023</td><td>7,852</td><td>4,929</td><td>760</td><td>277</td><td>281</td></tr><tr><td>2022</td><td>5,136</td><td>3,047</td><td>735</td><td>261</td><td>227</td></tr><tr><td>2021</td><td>6,220</td><td>4,128</td><td>715</td><td>262</td><td>228</td></tr><tr><td>2020</td><td>4,400</td><td>2,665</td><td>737</td><td>256</td><td>184</td></tr><tr><td>2019</td><td>3,978</td><td>2,495</td><td>740</td><td>260</td><td>184</td></tr><tr><td>2018</td><td>2,517</td><td>1,576</td><td>460</td><td>252</td><td>130</td></tr></tbody></table></div>
+<p>The rest were cancelled or rescheduled. On a typical weekday with inspections, there were about 25. Counts cover the housing permits we track; 2026 is partial.</p>
+<h2>Progress toward the state housing target (RHNA)</h2>
+<p>Berkeley has permitted 2,280 of its 8,934 6th-cycle units (25.5%), but only 8.7% of its very-low-income target.</p>
+<div class="scroll"><table><thead><tr><th>Income level</th><th>Target</th><th>Permitted</th><th>% of target</th></tr></thead><tbody><tr><td>Very low</td><td>2,446</td><td>213</td><td>8.7%</td></tr><tr><td>Low</td><td>1,408</td><td>194</td><td>13.8%</td></tr><tr><td>Moderate</td><td>1,416</td><td>144</td><td>10.2%</td></tr><tr><td>Above moderate</td><td>3,664</td><td>1,729</td><td>47.2%</td></tr><tr><td><strong>Total</strong></td><td><strong>8,934</strong></td><td><strong>2,280</strong></td><td><strong>25.5%</strong></td></tr></tbody></table></div>
+<p>Figures as of October 2026.</p>
+<h2>Data currency and sources</h2>
+<ul><li>Pipeline and completions: Explorer data updated December 3, 2026, after a refresh of Accela permit-issuance and inspection records; completions run through December 5 (last approved final November 13).</li><li>City permit report (CPRA): through June 26, 2026.</li><li>RHNA progress: October 7, 2026 build.</li><li>Inspections: Accela inspection records for 1,365 housing permits, captured May–December 2026.</li><li>Population and housing stock: California Department of Finance E-5, January 1, 2026.</li><li>Middle Housing: Accela Planning records marked &quot;Middle Housing&quot;, swept through September 19, 2026, with permits and inspections through December 2; ordinance terms from the <a href="https://berkeleyca.gov/construction-development/land-use-development/middle-housing-zoning">City&#x27;s Middle Housing page</a> and <a href="https://www.planetizen.com/news/2025/06/135399-berkeley-approves-middle-housing-ordinance">Planetizen</a>.</li><li>Pencil-out: BerkeleyBuild&#x27;s model (October 28 inputs) rerun December 5 with the height search raised from 12 to 30 stories.</li><li>Sources: <a href="./">berkeleybuild.com</a>, <a href="housing-audit.html">Housing Audit</a>, <a href="corridors-2026-12.html">The Corridors Vote</a>.</li></ul>
+<footer>
+<p class="src">BerkeleyBuild is an independent reconstruction of Berkeley&rsquo;s housing pipeline from the City&rsquo;s permit, inspection and planning records. <a href="./">Back to BerkeleyBuild</a> · <a href="methodology.html">Methods</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -61,6 +61,9 @@ DESC = {
    "machine."),
  "data-science-curriculum.html": ("Data Science Curriculum",
    "Rebuild Berkeley's housing record yourself, from the raw sources, across 18 notebooks."),
+ "housing-future-2026-12.html": ("Berkeley's Housing Future, as of December 5, 2026",
+   "A two-part summary from the City's own records: 11,318 homes approved or proposed, why approved homes aren't "
+   "getting built, what the corridor rezoning and Middle Housing can and can't do, and every project building today."),
  "corridors-2026-12.html": ("The corridors vote changes the map, not the math",
    "The December 2026 vote on taller opportunity sites in the Elmwood, Solano and North Shattuck, against Berkeley's "
    "own permit record and a pencil-out of what new buildings are worth: where new homes will come from, 2027-2030."),

@@ -64,6 +64,9 @@ DESC = {
  "housing-future-2026-12.html": ("Berkeley's Housing Future, as of December 5, 2026",
    "A two-part summary from the City's own records: 11,318 homes approved or proposed, why approved homes aren't "
    "getting built, what the corridor rezoning and Middle Housing can and can't do, and every project building today."),
+ "next-five-years-2026-12.html": ("Berkeley's houses and apartments, the next five years",
+   "55,521 houses and apartments today and about 2,600 more expected by 2031, year by year; where San Pablo, North Berkeley "
+   "BART and Adeline with Ashby BART stand; and why upzoning adds none before 2030."),
  "corridors-2026-12.html": ("The corridors vote changes the map, not the math",
    "The December 2026 vote on taller opportunity sites in the Elmwood, Solano and North Shattuck, against Berkeley's "
    "own permit record and a pencil-out of what new buildings are worth: where new homes will come from, 2027-2030."),

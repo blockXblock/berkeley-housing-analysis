@@ -365,9 +365,10 @@
 .nf5 .k{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#FDB515}
 .nf5 h2{margin:.35rem 0 .4rem;font-size:clamp(1.6rem,4.4vw,2.5rem);line-height:1.08;font-weight:800;color:#fff;border:0;padding:0}
 .nf5 .dk{margin:0;font-size:clamp(.98rem,2.3vw,1.15rem);line-height:1.45;color:#DCE5F2}
-.nf5 .st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding:1.2rem 1.5rem .4rem}
+.nf5 .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;padding:1.2rem 1.5rem .4rem}
 .nf5 .st b{display:block;font-size:clamp(1.6rem,4.6vw,2.6rem);line-height:1;color:#003262;font-weight:800}
 .nf5 .st b.au{color:#B07A00}
+.nf5 .st .tot{background:#FFF4D6;border-radius:10px;padding:.6rem .8rem;margin:-.6rem -.8rem}
 .nf5 .st span{display:block;margin-top:.3rem;font-size:.92rem;font-weight:600;line-height:1.3}
 .nf5 .ch{padding:.6rem 1.5rem 0}
 .nf5 .ct{font-weight:700;font-size:1rem;margin:0 0 .4rem}
@@ -377,33 +378,33 @@
 .nf5 .stk{position:relative;display:flex;flex-direction:column}
 .nf5 .stk i{display:block}
 .nf5 .stk i:first-child{border-radius:3px 3px 0 0}
-.nf5 .sl{position:absolute;left:-4px;right:-4px;border-top:3px dashed #C2410C}
 .nf5 .yrs{display:flex;gap:clamp(6px,2vw,18px);padding-top:.35rem}
 .nf5 .yrs span{flex:1 1 0;text-align:center;font-weight:700;font-size:clamp(.78rem,2vw,.98rem);line-height:1.15}
 .nf5 .yrs small{display:block;font-weight:500;font-size:.72rem;color:#6B7280}
 .nf5 .mut .stk{opacity:.55} .nf5 .mut .n{color:#6B7280}
 .nf5 .lg{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.82rem;color:#4A5263;margin:.6rem 0 0}
 .nf5 .lg i{display:inline-block;width:.8rem;height:.8rem;border-radius:2px;vertical-align:-.08rem;margin-right:.3rem}
-.nf5 .lg i.d{height:0;border-top:3px dashed #C2410C;width:1rem;border-radius:0;vertical-align:.2rem}
 .nf5 .ft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;padding:1rem 1.5rem 1.3rem}
 .nf5 .ft p{margin:0;font-size:.95rem;color:#4A5263;max-width:44ch}
 .nf5 .go{display:inline-block;background:#FDB515;color:#002676;font-weight:800;text-decoration:none;padding:.75rem 1.2rem;border-radius:10px;font-size:1.05rem}
 .nf5 .go:hover{background:#FFC72C}
+@media (max-width:860px){.nf5 .st{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.nf5 .st{grid-template-columns:1fr;gap:.7rem} .nf5 .hd,.nf5 .st,.nf5 .ch,.nf5 .ft{padding-left:1rem;padding-right:1rem} .nf5 .bars{height:230px}}
 </style>
 <section class="nf5" aria-labelledby="nf5h">
 <div class="hd"><div class="k">Berkeley housing · December 2026</div>
 <h2 id="nf5h">Berkeley&rsquo;s houses and apartments, the next five years</h2>
-<p class="dk">An application to build an apartment building submitted in early 2027 gets its building permits around 2029, then builds and opens around 2031.</p></div>
+<p class="dk">An application to build an apartment building submitted in early 2027 gets its building permits around 2029, then builds, inspects, and opens around 2031.</p></div>
 <div class="st">
 <div><b>55,521</b><span>houses and apartments in Berkeley today</span></div>
-<div><b>+2,600</b><span>expected in 2027&ndash;2031 (about 1,600 if construction slows)</span></div>
-<div><b class="au">&asymp; 60</b><span>from upzoning and Middle Housing combined</span></div>
+<div><b>+2,600</b><span>expected in 2027&ndash;2031</span></div>
+<div><b class="au">+60</b><span>about 60 more from upzoning and Middle Housing</span></div>
+<div class="tot"><b>&asymp; 58,700</b><span>houses and apartments by the end of 2031, counting the 496 finished in 2026</span></div>
 </div>
 <div class="ch"><p class="ct">Houses and apartments expected to be finished each year</p>
-<div class="bars" role="img" aria-label="Finished in 2026: 496. Expected: 2027 610, 2028 323, 2029 574, 2030 556, 2031 about 556. Slow case: 104, 542, 503, 246, 246."><div class="col"><span class="n">496</span><div class="stk"><i style="height:163px;background:#A7A9AE"></i></div></div><div class="col"><span class="n">610</span><div class="stk"><i style="height:162px;background:#003262"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i><b class="sl" style="bottom:34px"></b></div></div><div class="col"><span class="n">323</span><div class="stk"><i style="height:68px;background:#003262"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i><b class="sl" style="bottom:178px"></b></div></div><div class="col"><span class="n">574</span><div class="stk"><i style="height:145px;background:#4D86C4"></i><i style="height:6px;background:#003262"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i><b class="sl" style="bottom:165px"></b></div></div><div class="col"><span class="n">556</span><div class="stk"><i style="height:145px;background:#4D86C4"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i><b class="sl" style="bottom:81px"></b></div></div><div class="col mut"><span class="n">≈ 556</span><div class="stk"><i style="height:145px;background:#4D86C4"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i><b class="sl" style="bottom:81px"></b></div></div></div>
+<div class="bars" role="img" aria-label="Finished in 2026: 496. Expected: 2027 610, 2028 323, 2029 574, 2030 556, 2031 about 556."><div class="col"><span class="n">496</span><div class="stk"><i style="height:163px;background:#A7A9AE"></i></div></div><div class="col"><span class="n">610</span><div class="stk"><i style="height:162px;background:#003262"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i></div></div><div class="col"><span class="n">323</span><div class="stk"><i style="height:68px;background:#003262"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i></div></div><div class="col"><span class="n">574</span><div class="stk"><i style="height:145px;background:#4D86C4"></i><i style="height:6px;background:#003262"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i></div></div><div class="col"><span class="n">556</span><div class="stk"><i style="height:145px;background:#4D86C4"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i></div></div><div class="col mut"><span class="n">≈ 556</span><div class="stk"><i style="height:145px;background:#4D86C4"></i><i style="height:8px;background:#FDB515"></i><i style="height:30px;background:#9DB8D9"></i></div></div></div>
 <div class="yrs" aria-hidden="true"><span>2026<small>finished</small></span><span>2027</span><span>2028</span><span>2029</span><span>2030</span><span>2031<small>same pace</small></span></div>
-<div class="lg"><span><i style="background:#003262"></i>Under construction now</span><span><i style="background:#4D86C4"></i>Approved, starting at today&rsquo;s pace</span><span><i style="background:#FDB515"></i>2&ndash;4 units</span><span><i style="background:#9DB8D9"></i>ADUs and houses</span><span><i class="d"></i>Slow case</span></div>
+<div class="lg"><span><i style="background:#003262"></i>Under construction now</span><span><i style="background:#4D86C4"></i>Approved, starting at today&rsquo;s pace</span><span><i style="background:#FDB515"></i>2&ndash;4 units</span><span><i style="background:#9DB8D9"></i>ADUs and houses</span></div>
 </div>
 <div class="ft"><p>San Pablo, North Berkeley BART, Adeline and Ashby BART: where the big sites stand, year by year.</p><a class="go" href="next-five-years-2026-12.html">See the full picture &rarr;</a></div>
 </section>

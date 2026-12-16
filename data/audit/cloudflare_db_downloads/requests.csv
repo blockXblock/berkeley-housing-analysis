@@ -1,0 +1,8 @@
+datetime,path,method,status,bytes,country,user_agent,count,sample_interval
+2026-11-22T17:39:06Z,/data/berkeley_housing_public.db,GET,200,77957720,US,curl/8.14.1,10,10
+2026-11-29T15:54:07Z,/data/berkeley_housing_public.db,GET,200,1843965,US,"Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",1,1
+2026-12-02T07:00:57Z,/data/berkeley_housing_public.db,GET,200,7795746,US,curl/8.7.1,1,1
+2026-12-02T18:05:10Z,/data/berkeley_housing_public.db,GET,200,7795747,US,curl/8.7.1,1,1
+2026-12-02T18:05:12Z,/data/berkeley_housing_public.db,GET,404,28794,US,curl/8.7.1,1,1
+2026-12-10T09:15:38Z,/data/berkeley_housing_public.db,HEAD,200,1062,US,alarune-wi-inventory/1.0,1,1
+2026-12-10T13:51:47Z,/data/berkeley_housing_public.db,GET,200,1870000,AR,"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",1,1

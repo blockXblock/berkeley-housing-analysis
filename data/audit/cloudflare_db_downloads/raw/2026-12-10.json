@@ -1,0 +1,36 @@
+[
+ {
+  "avg": {
+   "sampleInterval": 1
+  },
+  "count": 1,
+  "dimensions": {
+   "clientCountryName": "US",
+   "clientRequestHttpMethodName": "HEAD",
+   "clientRequestPath": "/data/berkeley_housing_public.db",
+   "datetime": "2026-12-10T09:15:38Z",
+   "edgeResponseStatus": 200,
+   "userAgent": "alarune-wi-inventory/1.0"
+  },
+  "sum": {
+   "edgeResponseBytes": 1062
+  }
+ },
+ {
+  "avg": {
+   "sampleInterval": 1
+  },
+  "count": 1,
+  "dimensions": {
+   "clientCountryName": "AR",
+   "clientRequestHttpMethodName": "GET",
+   "clientRequestPath": "/data/berkeley_housing_public.db",
+   "datetime": "2026-12-10T13:51:47Z",
+   "edgeResponseStatus": 200,
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+  },
+  "sum": {
+   "edgeResponseBytes": 1870000
+  }
+ }
+]

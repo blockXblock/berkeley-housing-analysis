@@ -1,0 +1,19 @@
+[
+ {
+  "avg": {
+   "sampleInterval": 1
+  },
+  "count": 1,
+  "dimensions": {
+   "clientCountryName": "US",
+   "clientRequestHttpMethodName": "GET",
+   "clientRequestPath": "/data/berkeley_housing_public.db",
+   "datetime": "2026-11-29T15:54:07Z",
+   "edgeResponseStatus": 200,
+   "userAgent": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+  },
+  "sum": {
+   "edgeResponseBytes": 1843965
+  }
+ }
+]

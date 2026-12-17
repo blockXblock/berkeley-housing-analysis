@@ -209,6 +209,36 @@ def write_metadata(rows):
     meta["databases"]["berkeley_housing_map"]["tables"]["projects"]["plugins"] = {
         "datasette-cluster-map": {"latitude_column": "latitude", "longitude_column": "longitude"}}
     json.dump(meta, open(path, 'w'), indent=2)
+    return meta
+
+
+PUBLIC_META = 'docs/data/berkeley_housing_public.metadata.json'
+
+
+def write_public_metadata(meta):
+    """The reporters' Datasette-Lite links pass this file as ?metadata= (docs/reporters.html): the SAME table docs as the
+    Fly instance, under the public copy's database name, plus which v4 it was built from and how recent its records are,
+    so a reader always sees what they are querying. Deterministic (no generation timestamp): an unchanged build writes
+    an unchanged file."""
+    import hashlib
+    sha = hashlib.sha256(open(V4, 'rb').read()).hexdigest()[:8]
+    con = sqlite3.connect(f'file:{PUBLIC}?mode=ro', uri=True)
+    through = con.execute("SELECT MAX(substr(event_date,1,10)) FROM timeline WHERE event_date <= date('now')").fetchone()[0]
+    con.close()
+    src = meta["databases"]["berkeley_housing_map"]
+    # The Fly description says owner names are shown as the records give them; that is NOT true of this copy, which
+    # carries the publishing rule's masking -- so the public copy says its own thing, never src["description"].
+    about = (f"Records through {through}; built from v4 {sha}. The current copy is always "
+             f"https://berkeleybuild.com/data/berkeley_housing_public.db, with example questions at "
+             f"https://berkeleybuild.com/reporters.html. Organizations are named; a private individual is shown as "
+             f"'individual owner' or 'individual'.")
+    pub = {"title": "Berkeley housing pipeline (public copy)", "description": about,
+           "source": meta["source"], "source_url": "https://berkeleybuild.com/reporters.html", "license": meta["license"],
+           "databases": {"berkeley_housing_public": {"title": src["title"], "description": about,
+                         "tables": {t: {k: v for k, v in d.items() if k in ("title", "description")}
+                                    for t, d in src["tables"].items()}}}}
+    json.dump(pub, open(PUBLIC_META, 'w'), indent=2)
+    print(f"  public metadata: {PUBLIC_META} (records through {through}, v4 {sha})")
 
 
 def write_readme_counts(rows, readme='datasette-deploy/README.md'):
@@ -226,12 +256,13 @@ def write_readme_counts(rows, readme='datasette-deploy/README.md'):
 
 def main():
     rows, before, masked = build_housing()
-    write_metadata(rows)
+    meta = write_metadata(rows)
     write_readme_counts(rows)
     # THE PUBLIC MIRROR for reporters (docs/reporters.html, Datasette-Lite): the SAME masked database, published at
     # berkeleybuild.com/data/berkeley_housing_public.db. It replaces the July one-time full copy of v2
     # (berkeley_housing_v2_public.db), which carried private owners' names (publishing rule, 2026-10-01).
     shutil.copyfile(OUT, PUBLIC)
+    write_public_metadata(meta)
     print(f"  public mirror: {PUBLIC} ({os.path.getsize(PUBLIC)/1048576:.1f} MB) -- served when docs/ deploys")
     print("=== berkeley_housing_map.db (rebuilt from v4) ===")
     print(f"  {'table':22}{'was':>9}{'now':>9}   change")

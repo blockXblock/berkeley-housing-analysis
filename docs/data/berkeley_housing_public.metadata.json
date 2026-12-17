@@ -1,0 +1,55 @@
+{
+  "title": "Berkeley housing pipeline (public copy)",
+  "description": "Records through 2026-11-30; built from v4 c92ccaf6. The current copy is always https://berkeleybuild.com/data/berkeley_housing_public.db, with example questions at https://berkeleybuild.com/reporters.html. Organizations are named; a private individual is shown as 'individual owner' or 'individual'.",
+  "source": "City of Berkeley (Accela, CPRA productions, Rent Board), Alameda County assessor, CTCAC",
+  "source_url": "https://berkeleybuild.com/reporters.html",
+  "license": "Public Domain (CC0)",
+  "databases": {
+    "berkeley_housing_public": {
+      "title": "Housing Pipeline (1,577 projects)",
+      "description": "Records through 2026-11-30; built from v4 c92ccaf6. The current copy is always https://berkeleybuild.com/data/berkeley_housing_public.db, with example questions at https://berkeleybuild.com/reporters.html. Organizations are named; a private individual is shown as 'individual owner' or 'individual'.",
+      "tables": {
+        "projects": {
+          "title": "Projects (1,577)",
+          "description": "One row per project (v4 v_projects). project_key is the stable public id (anchor Planning record, else first master permit). Status, units, tiers, pathways and dates come from sources; see the methodology for each."
+        },
+        "timeline": {
+          "title": "Timeline (12,224)",
+          "description": "Each project's Planning records and building-permit events, dated as the City recorded them."
+        },
+        "people": {
+          "title": "People and organizations, by role (13,214)",
+          "description": "Every role from its own record: owner of record (County roll), permit owner and contractors (building permit pages), architect and engineers (plan title blocks), property manager and rental owner (Rent Board), developer and general partners (CTCAC), funders (funding ledger), City reviewers and inspectors. Names as the public records give them."
+        },
+        "businesses": {
+          "title": "Licensed businesses at each project (294)",
+          "description": "City business licenses (2025-11-15 export) on a project's parcels or addresses. The export lacks some tenants that permits show, so no license does not mean vacant."
+        },
+        "city_records": {
+          "title": "City records at each project's buildings (9,473)",
+          "description": "Every Accela Building and Planning listing at the project's building addresses (tenant improvements, business certificates, signs, short-term rentals). in_project = 1 when the record is one of the project's own."
+        },
+        "adu_rent_board": {
+          "title": "ADUs in the Rent Board registry (683)",
+          "description": "Each ADU at one of three strengths: board_labelled_adu (the Board labels the unit ADU), parcel_registrations (units on the parcel, none labeled ADU), no_registration_found (NOT 'not rented'). Tenancy start shown as the year."
+        },
+        "permits": {
+          "title": "Building permits (2,484)",
+          "description": "Master, phase and attached permits of each project's buildings, with submitted / issued / finaled dates and the model-read housing role."
+        },
+        "parcels": {
+          "title": "Parcels and assessed values (1,747)",
+          "description": "Each project's current parcels (County lineage) and the assessor's current values."
+        },
+        "documents": {
+          "title": "Documents (266)",
+          "description": "Plan sets, applications and forms held in R2, with SHA-256."
+        },
+        "approval_times": {
+          "title": "Time to approval, by route (389)",
+          "description": "One row per City-approved project: filing to approval, approval to first building permit, route (ministerial SB 35 / AB 2011 vs discretionary), the body as the City recorded it, and decided_by from the Zoning Adjustments Board's own minutes where they record its approval (decided_by_source cites the meeting). UC excluded."
+        }
+      }
+    }
+  }
+}

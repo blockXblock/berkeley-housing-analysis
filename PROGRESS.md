@@ -5,6 +5,25 @@
 
 ---
 
+## 2026-12-16 — M2 synced to the M1's Dec 3–8 work; usage tracking for the public database
+- **Found:** this Mac (M2) had been copied before the M1's Dec 3–8 work: local dev 23 behind origin/dev, live v4 still
+  b93c51c1. **Synced (John: "You do it"):** my 2 commits rebased onto origin/dev (backup branch
+  `backup/dev-pre-sync-2026-12-16`; pre-sync local edits saved to `scratch/2026-12-16_sync/local_tracked_changes.patch`,
+  27 untracked copies of files upstream had committed moved to `scratch/2026-12-16_sync/untracked_backup/`). John ran the
+  v4 swap: live = **c92ccaf6157f72a0** from `scratch/2026-12-02_rebuild/chain2`, r--r--r--, integrity ok; b93c51c1 kept
+  as `databases/keep_snapshot_2026-12-03_pre-accela-refresh.db` (same name as on the M1). **Verified:**
+  gen_datasette_dbs from c92ccaf6 reproduces the deployed `docs/data/berkeley_housing_public.db` byte for byte.
+  **Before erasing the M1:** check it has nothing else outside git since Dec 3 (other DBs, scratch, T7 work).
+- **Usage of the public database:** weekly launchd job `com.berkeleybuild.github-traffic` (Mon 09:00) runs
+  `scripts/github_traffic_snapshot.py` (GitHub's 14-day views/clones -> `data/audit/github_traffic/`) and
+  `scripts/cloudflare_db_downloads.py` (berkeleybuild.com/data/*.db requests, one query per UTC day, no IPs ->
+  `data/audit/cloudflare_db_downloads/`). gh needs the `repo` scope; Cloudflare uses wrangler's login (the
+  `.env.cloudflare` token has expired). First numbers: GitHub 286 clones / 115 unique in 14 days; ~6 outside fetches of
+  the .db in 31 days, incl. an OpenAI "AI Assistant" fetch on 11-22. Site-wide (31 d): ~5,900 IPs, ≥72% bots,
+  ~844 probable people.
+- **Next:** reporters page on the new Datasette Lite (pin `ref`, map + charts plugins, metadata). dbshare.town listing
+  is John's call (his Bluesky account).
+
 ## 2026-12-03 — Corridors vote note at docs/corridors-2026-12.html (dev `86ceef9a`; not deployed)
 - John: a note responding to the 2026-12-01 Council vote (opportunity sites 5 / 7 / 7 stories, C-E / C-SO / C-NS):
   zoning changes the business environment for existing shops without changing development economics. Source for the
